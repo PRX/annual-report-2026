@@ -41,6 +41,16 @@
     --btn-background-color--hover: #{mix(white, $cyan, 25%)};
   }
 
+  &.violet {
+    --btn-background-color: #{$violet};
+    --btn-background-color--hover: #{mix(black, $violet, 25%)};
+    --btn-text-color: #{$white};
+
+    svg path {
+      stroke: currentColor;
+    }
+  }
+
   &.orange {
     --btn-background-color: #{$orange};
     --btn-background-color--hover: #{mix(white, $orange, 25%)};
