@@ -2,7 +2,7 @@
 content-type: "content-interlude"
 featured-image:
   url: img/content/PRX-Layer6.png
-  alt: ""
+  alt: "Illustration of a diverse group of five people gathered around a studio microphone inside a speech bubble shaped like a video player, surrounded by two hands holding up a brain, a computer monitor showing a rising bar chart, a video camera with social media icons, and a radio tower above a hillside town."
 quotes:
   - text: "<p>I love <i>Ear Hustle</i>! You and all the people you give a microphone to are the real heroes in the world. I’m a public defender and I love my clients and feel honored to have the privilege to advocate on their behalf. Nothing stops the heartbreak when they get incarcerated. <i>Ear Hustle</i> brings humanity to our injustice system and allows folks to express their love and tell their stories - it’s invaluable!</p>"
     citation: "Lyndsay A., Reno, Nevada"

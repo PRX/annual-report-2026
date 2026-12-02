@@ -9,7 +9,7 @@ color: "teal"
 menu-group: "1"
 header-image:
   url: img/content/PRX-Layer2.png
-  alt: ""
+  alt: "Illustration of a person in an orange shirt speaking into a studio microphone inside a blue speech bubble, next to a thought bubble of two hands holding up a brain."
 blocks:
   - subhead: "Listeners deserve stories made with care. Artists who make them deserve a partner who believes in the power of human creativity."
   - text: |

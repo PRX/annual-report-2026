@@ -9,7 +9,7 @@ color: "orange"
 menu-group: "1"
 header-image:
   url: img/content/PRX-Layer4.png
-  alt: ""
+  alt: "Illustration of a person speaking into a studio microphone inside a speech bubble shaped like a video player, surrounded by two hands holding up a brain, a computer monitor showing a rising bar chart, and a video camera with social media icons."
 blocks:
   - subhead: "PRX is creating shared, community-driven technology that makes the day-to-day work of local public media stations smoother and more financially viable."
   - text: |

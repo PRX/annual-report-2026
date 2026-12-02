@@ -9,7 +9,7 @@ color: "orange"
 menu-group: "1"
 header-image:
   url: img/content/PRX-Layer1.png
-  alt: ""
+  alt: "Illustration of a person in an orange shirt speaking into a studio microphone inside a large blue speech bubble."
 blocks:
   - subhead: "PRX curates partners, not shows."
   - text: |

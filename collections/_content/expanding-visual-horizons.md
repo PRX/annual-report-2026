@@ -9,7 +9,7 @@ color: "violet"
 menu-group: "1"
 header-image:
   url: img/content/PRX-Layer3.png
-  alt: ""
+  alt: "Illustration of a person speaking into a studio microphone inside a speech bubble shaped like a video player, between a thought bubble of two hands holding up a brain and a video camera surrounded by social media icons."
 blocks:
   - subhead: "PRX is rooted in audio-first storytelling, but we are building expertise that meets audiences where they are."
   - text: |

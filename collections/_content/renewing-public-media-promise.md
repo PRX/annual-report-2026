@@ -9,7 +9,7 @@ color: "violet"
 menu-group: "1"
 header-image:
   url: img/content/PRX-Layer6.png
-  alt: ""
+  alt: "Illustration of a diverse group of five people gathered around a studio microphone inside a speech bubble shaped like a video player, surrounded by two hands holding up a brain, a computer monitor showing a rising bar chart, a video camera with social media icons, and a radio tower above a hillside town."
 blocks:
   - subhead: "A new vision for public media requires work that is both relational and structural."
   - text: |

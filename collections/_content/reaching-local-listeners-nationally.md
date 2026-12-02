@@ -9,7 +9,7 @@ color: "teal"
 menu-group: "1"
 header-image:
   url: img/content/PRX-Layer5.png
-  alt: ""
+  alt: "Illustration of a person speaking into a studio microphone inside a speech bubble shaped like a video player, surrounded by two hands holding up a brain, a computer monitor showing a rising bar chart, a video camera with social media icons, and a radio tower above a hillside town."
 blocks:
   - subhead: "From tuning into <em>The World</em> with KGHR in Tuba, Arizona, <em>Left, Right and Center</em>, with KXWT in West Texas, <em>Reveal</em> with KGLT in Bozeman, Montana, and <em>The Sam Sanders Show</em> with WEVO in Concord, New Hampshire, listeners can hear the best of public radio on their local air because of PRX."
   - text: |
