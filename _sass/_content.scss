@@ -125,29 +125,6 @@ prx-audio-quote {
   }
 }
 
-.content-interlude {
-  padding-block: 3rem;
-  
-  p {
-    color: $navy;
-
-    a {color: $blue;}
-  }
-
-  .btn {
-    display: inline-block;
-  }
-}
-
-.content-donor-quote {
-  max-width: 800px;
-}
-
-.donate {
-  margin: 0;
-  display: inline-block;
-}
-
 .content-interlude-image {
   align-content: end;
   padding-bottom: 0;
@@ -182,8 +159,6 @@ prx-audio-quote {
       color: $navy;
 
        a {color: $navy;}
-
-      &.donate {margin-top: 1rem;}
 
       @media (min-width: 768px) {
         font-size: 1rem;

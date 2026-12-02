@@ -36,14 +36,6 @@
     color: var(--_btn-text-color--hover);
   }
 
-  &.text-white {
-    color: $white;
-  }
-
-  &.white {
-    --btn-background-color: #{$white};
-  }
-
   &.cyan {
     --btn-background-color: #{$cyan};
     --btn-background-color--hover: #{mix(white, $cyan, 25%)};
@@ -59,8 +51,4 @@
     --btn-background-color--hover: #{mix(white, $yellow, 25%)};
   }
 
-  &.blue {
-    --btn-background-color: #{$blue};
-    --btn-background-color--hover: #{mix(white, $blue, 25%)};
-  }
 }

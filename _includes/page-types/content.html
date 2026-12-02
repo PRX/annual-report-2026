@@ -24,16 +24,6 @@
         {%- endif -%}
         {{ content.title }}
       </h2>
-      {%- if content.blocks -%}
-      {%- elsif content.intro -%}
-      <div class="content-intro">
-        <div class="content-intro--layout">
-          <div class="content-content">
-            {{ content.intro }}
-          </div>
-        </div>
-      </div>
-      {%- endif -%}
     </div>
     {%- if content.blocks -%}
     {%- for block in content.blocks -%}
@@ -57,45 +47,12 @@
     </div>
       {%- endif -%}
     {%- endfor -%}
-    {%- else -%}
-    {%- if content.quotes[0] -%}
-    {%- assign quote = content.quotes[0] -%}
-    <div class="content-quote">
-      {% include components/quote.html
-        text=quote.text
-        citation=quote.citation
-        image=quote.image
-        alt=quote.alt
-        audio=quote.audio
-      %}
-    </div>
-    {%- endif -%}
-    {%- if content.content -%}
+    {%- elsif content.content -%}
     <div class="content-main">
       <div class="content-content">
         {{ content.content }}
       </div>
     </div>
-    {%- endif -%}
-
-    {%- if content.quotes[1] -%}
-    {%- assign quote = content.quotes[1] -%}
-    <div class="content-quote">
-      {% include components/quote.html
-        text=quote.text
-        citation=quote.citation
-        image=quote.image
-        alt=quote.alt
-        audio=quote.audio
-      %}
-    </div>
-    {%- endif -%}
-    {%- endif -%}
-
-    {%- if content.featured-image -%}
-    <figure class="content-featured-image">
-      {% picture show-featured-image {{ content.featured-image.url }} --alt {{ content.featured-image.alt }}  %}
-    </figure>
     {%- endif -%}
   </div>
 
@@ -122,12 +79,6 @@
 
   {%- if content.financials -%}
     {% include components/financials.html %}
-  {%- endif -%}
-
-  {%- if content.carousel -%}
-    {% include components/carousel.html
-      carousel=content.carousel
-    %}
   {%- endif -%}
 </section>
 {%- assign previous_header_image = content.header-image -%}
