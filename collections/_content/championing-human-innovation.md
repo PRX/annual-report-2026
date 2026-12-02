@@ -8,7 +8,7 @@ link:
 color: "teal"
 menu-group: "1"
 header-image:
-  url: img/content/placeholder-2.jpg
+  url: img/content/PRX-Layer2.png
   alt: ""
 blocks:
   - subhead: "Listeners deserve stories made with care. Artists who make them deserve a partner who believes in the power of human creativity."

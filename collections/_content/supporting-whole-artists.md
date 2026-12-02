@@ -8,7 +8,7 @@ link:
 color: "orange"
 menu-group: "1"
 header-image:
-  url: img/content/placeholder-1.jpg
+  url: img/content/PRX-Layer1.png
   alt: ""
 blocks:
   - subhead: "PRX curates partners, not shows."

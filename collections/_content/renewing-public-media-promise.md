@@ -8,7 +8,7 @@ link:
 color: "violet"
 menu-group: "1"
 header-image:
-  url: img/content/placeholder-6.jpg
+  url: img/content/PRX-Layer6.png
   alt: ""
 blocks:
   - subhead: "A new vision for public media requires work that is both relational and structural."
