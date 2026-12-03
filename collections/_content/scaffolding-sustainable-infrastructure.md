@@ -17,6 +17,9 @@ blocks:
   - quote:
       text: "<p>We want all of our tech to talk to everything. We are not building a closed system.</p>"
       citation: "Chad Lampe, Director of Public Media Partnerships"
+      audio:
+        url: assets/audio/chad-lampe-open-technology.mp3
+        transcript: assets/audio/chad-lampe-open-technology.vtt
   - text: |
       PRX kept many services free for more than 347 stations with financial support through [Public Media Infrastructure](https://publicmedia.tech/). PMI is a nonprofit founded by five leading public media organizations, including PRX, coordinating services across the sector in the wake of federal defunding and the closure of the Corporation for Public Broadcasting. Investment from PMI is supporting our tech team’s work to build a brand-safe, vetted ad marketplace. This allows for a network effect, helping station producers generate additional revenue on their podcast content, while protecting listeners who will never have their private data compromised for ad sales. In January, PRX acquired Soundrise, expanding our sponsorship sales capabilities and bringing additional expertise in connecting mission-driven audio with values-aligned advertisers. Soundrise has since been fully integrated into PRX as PRX Sales, creating a unified sales operation across our podcast, broadcast, and digital portfolio.
   - subhead: "We are innovating to build infrastructure that serves all of public media, not just PRX."
@@ -26,8 +29,11 @@ blocks:
       Part of our team’s job is to support public media’s future capacity. Many smaller stations have never had access to technology like dynamic ad injection — a Dovetail feature that allows stations to leverage new sponsors and fundraising opportunities across their catalogue, instead of uploading baked-in ads that quickly become outdated. Others have questions about how to bundle their digital assets — like newsletters, podcasts, and displays — to make the most impact. Some larger stations have relied on expensive commercial technology that isn't designed with public media in mind. PRX works with each partner on a person-to-person level to the benefit of the station, the system, and the listener tuning in at home.
   - quote:
       text: "<p>I wanted us to view relationships with stations on the people level first, before the portfolio, or the profit. … So the way that manifests is that we are responsive. Supportive. Thoughtful. Helpful. Available. Resourceful. And fun.</p>"
-      citation: "Sean Nesbitt, Sr. Director of Public Media Strategy"
+      citation: "Sean Nesbitt, Senior Director of Public Media Strategy"
       image: img/staff/sean.webp
+      audio:
+        url: assets/audio/sean-nesbitt-people-first.mp3
+        transcript: assets/audio/sean-nesbitt-people-first.vtt
 stats:
   file: stats-scaffolding-sustainable-infrastructure
 ---
