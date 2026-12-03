@@ -1,10 +1,9 @@
 .welcome {
-  --_welcome--gutter: var(--welcome--gutter, var(--content--gutter, 4rem));
+  --_welcome--gutter: var(--welcome--gutter, var(--content--gutter, 1rem));
   --_welcome--column-gap: var(--welcome--column-gap, var(--content---column-gap, 3rem));
-  --_welcome--row-gap: var(--welcome--row-gap, var(--content---row-gap, 4rem));
+  --_welcome--row-gap: var(--welcome--row-gap, var(--content---row-gap, 1rem));
   --_welcome--padding-y: var(--welcome--padding-y, var(--content--padding-y, 3rem));
   --_welcome--color: var(--welcome--color, #{$orange});
-  --_welcome--bg--color: var(--welcome--bg--color, #{$navy});
   --_welcome--accent--color1: var(--welcome-image--accent--color1, #{$yellow});
   --_welcome--accent--color2: var(--welcome-image--accent--color2, #{$cyan});
 
@@ -15,9 +14,6 @@
 
   padding-block: var(--_welcome--padding-y);
   padding-inline: 0;
-
-  background: var(--_welcome--bg--color);
-  background: linear-gradient(to right, $navy, $teal);
 
   &:nth-of-type(odd):nth-of-type(4n + 1) {
     --welcome--color: #{$yellow};
@@ -32,7 +28,7 @@
   }
 
   @media (min-width: 768px) {
-    --welcome--gutter: 6rem;
+    --welcome--gutter: 1rem;
   }
 }
 
@@ -41,28 +37,6 @@
 
   container-name: welcome-main;
   container-type: inline-size;
-}
-
-.welcome-main--layout {
-  display: grid;
-  grid-template-areas:
-    "sidebar"
-    "main";
-  column-gap: var(--_welcome--column-gap);
-  row-gap: calc(var(--_welcome--row-gap) / 2);
-  align-content: start;
-
-  @container welcome-main (width >= 900px) {
-    grid-template-columns: minmax(300px, 1fr) 1fr minmax(300px, 1fr) ;
-    grid-template-rows: min-content 1fr;
-    grid-template-areas:
-      "main main sidebar";
-
-      .welcome:nth-of-type(even) & {
-        grid-template-areas:
-          "sidebar main main";
-      }
-  }
 }
 
 .welcome-header {
@@ -93,8 +67,9 @@
   margin-bottom: 0;
 }
 
-.welcome-quote {
-  grid-area: quote;
+.welcome > .stats {
+  grid-column: full-width;
+  width: 100%;
 }
 
 .welcome-content {
@@ -111,38 +86,7 @@
   blockquote {
     padding: calc(var(--_welcome--row-gap) / 1.5);
     border-left: 3px dotted $orange;
-    color: $orange;
-  }
-}
-
-.welcome-sidebar {
-  grid-area: sidebar;
-
-  container-name: welcome-sidebar;
-  container-type: inline-size;
-}
-
-.welcome-sidebar--layout {
-  display: grid;
-  justify-content: center;
-  align-content: start;
-  grid-template-areas:
-    "image"
-    "audio";
-  column-gap: var(--_welcome--column-gap);
-  row-gap: calc(var(--_welcome--row-gap) / 2);
-}
-
-.welcome-image {
-  grid-area: image;
-  justify-self: center;
-
-  img {
-    margin-bottom: 1rem;
-    border-radius: 10px;
-    width: 100%;
-    max-width: 300px;
-    box-shadow: 10px -10px 0px 0px var(--_welcome--accent--color1), -10px 10px 0px 0px var(--_welcome--accent--color2);
+    color: $violet-700;
   }
 }
 

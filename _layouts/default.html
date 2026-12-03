@@ -13,10 +13,10 @@
 <body>
   {% include navbar/navbar.html %}
   {% include navbar/navbar-drawer.html %}
-  {% include page-types/hero.html %}
   <div class="layout-wrapper">
      <main id="layout-content" class="layout-content">
-
+      
+      {% include page-types/hero.html %}
       <section id="intro" class="container violet">
         <div class="content-wrapper">
           {{ content }}
@@ -27,10 +27,6 @@
         {% for welcome in site.welcome %}
           {% include page-types/welcome.html %}
         {% endfor %}
-      </div>
-
-      <div id="map-container" class="map">
-        {% include page-types/map.html %}
       </div>
 
       <div class="contents">
@@ -45,7 +41,7 @@
 
       {% include page-types/playlist.html %}
 
-    </div>
+    </main>
 
     {% include app/footer.html %}
   </div>

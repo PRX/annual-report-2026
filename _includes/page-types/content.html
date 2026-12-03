@@ -1,4 +1,18 @@
 <section id="{{ content.link.anchor | default: content.slug }}" class="container content {{ content.color }}">
+  {%- if content.header-image -%}
+  <figure class="content-header-image">
+    {%- if previous_header_image -%}
+    <div class="content-header-image-previous" aria-hidden="true">
+      {% picture section-header-image {{ previous_header_image.url }} %}
+    </div>
+    {%- endif -%}
+    {%- if content.header-image.alt != blank -%}
+    {% picture section-header-image {{ content.header-image.url }} --alt {{ content.header-image.alt }} %}
+    {%- else -%}
+    {% picture section-header-image {{ content.header-image.url }} %}
+    {%- endif -%}
+  </figure>
+  {%- endif -%}
   <div class="content-wrapper">
     <div class="content-header">
       <h2 class="content-title">
@@ -10,53 +24,35 @@
         {%- endif -%}
         {{ content.title }}
       </h2>
-      {%- if content.intro -%}
-      <div class="content-intro">
-        <div class="content-intro--layout">
-          <div class="content-content">
-            {{ content.intro }}
-          </div>
-        </div>
-      </div>
-      {%- endif -%}
     </div>
-    {%- if content.quotes[0] -%}
-    {%- assign quote = content.quotes[0] -%}
+    {%- if content.blocks -%}
+    {%- for block in content.blocks -%}
+      {%- if block.subhead -%}
+    <h3 class="content-subhead">{{ block.subhead }}</h3>
+      {%- elsif block.text -%}
+    <div class="content-main">
+      <div class="content-content">
+        {{ block.text | markdownify }}
+      </div>
+    </div>
+      {%- elsif block.quote -%}
     <div class="content-quote">
       {% include components/quote.html
-        text=quote.text
-        citation=quote.citation
-        image=quote.image
-        alt=quote.alt
-        audio=quote.audio
+        text=block.quote.text
+        citation=block.quote.citation
+        image=block.quote.image
+        alt=block.quote.alt
+        audio=block.quote.audio
       %}
     </div>
-    {%- endif -%}
-    {%- if content.content -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- elsif content.content -%}
     <div class="content-main">
       <div class="content-content">
         {{ content.content }}
       </div>
     </div>
-    {%- endif -%}
-
-    {%- if content.quotes[1] -%}
-    {%- assign quote = content.quotes[1] -%}
-    <div class="content-quote">
-      {% include components/quote.html
-        text=quote.text
-        citation=quote.citation
-        image=quote.image
-        alt=quote.alt
-        audio=quote.audio
-      %}
-    </div>
-    {%- endif -%}
-
-    {%- if content.featured-image -%}
-    <figure class="content-featured-image">
-      {% picture show-featured-image {{ content.featured-image.url }} --alt {{ content.featured-image.alt }}  %}
-    </figure>
     {%- endif -%}
   </div>
 
@@ -70,7 +66,11 @@
   {%- endif -%}
 
   {%- if content.awards -%}
-    {% include components/awards.html %}
+    {% include components/awards.html
+      awards_intro=content.awards-intro
+      press_intro=content.press-intro
+      appearances_title=content.appearances-title
+    %}
   {%- endif -%}
 
   {%- if content.donor-list -%}
@@ -80,10 +80,5 @@
   {%- if content.financials -%}
     {% include components/financials.html %}
   {%- endif -%}
-
-  {%- if content.carousel -%}
-    {% include components/carousel.html
-      carousel=content.carousel
-    %}
-  {%- endif -%}
 </section>
+{%- assign previous_header_image = content.header-image -%}

@@ -4,10 +4,15 @@
     {% picture show-featured-image {{ content.featured-image.url }} --alt {{ content.featured-image.alt }}  %}
   </figure>
   {%- endif -%}
-  {%- if content.show-tiles -%}
-    {% include components/show-tiles.html %}
-  {%- endif -%}
   <div class="content-wrapper{{- ' ' -}}{{- content.color if content.color -}}">
     {{ content.content }}
+    {%- for quote in content.quotes -%}
+    <div class="content-quote">
+      {% include components/quote.html
+        text=quote.text
+        citation=quote.citation
+      %}
+    </div>
+    {%- endfor -%}
   </div>
 </section>
