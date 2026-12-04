@@ -4,18 +4,15 @@
       href="#intro"
       label="Introduction"
       color="white"
-      icon="hand"
     %}
 
     {% for welcome in site.welcome %}
       {% assign href = welcome.link.anchor | default: content.slug | prepend: '#' %}
       {% assign label = welcome.link.label | default: welcome.title %}
-      {% assign icon = welcome.link.icon %}
       {% include components/menu-item.html
         href=href
         label=label
         color="white"
-        icon=icon
       %}
     {% endfor %}
 
@@ -41,7 +38,6 @@
       href="#playlist"
       label="Podcast Playlist"
       color="yellow"
-      icon="list-video"
       aria-label="hidden"
       slug=playlist
     %}
@@ -49,7 +45,6 @@
     {% include components/menu-item.html
       href="?campaign=733266&c_src=AR-2025&c_src2=menu"
       color="cyan"
-      icon="heart-handshake"
       aria-label="hidden"
       label="Donate"
     %}

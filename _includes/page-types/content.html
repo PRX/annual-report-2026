@@ -16,12 +16,6 @@
   <div class="content-wrapper">
     <div class="content-header">
       <h2 class="content-title">
-        {%- if content.link.icon -%}
-        <span class="icon">
-          {%- capture icon_path %}svg/icons/{{ content.link.icon }}.svg{% endcapture -%}
-          {% include {{ icon_path }} %}
-        </span>
-        {%- endif -%}
         {%- if content.title-svg -%}
         {% include components/section-title.html svg=content.title-svg label=content.title %}
         {%- else -%}

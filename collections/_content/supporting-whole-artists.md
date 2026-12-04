@@ -5,7 +5,6 @@ title-svg: "02-Supporting-the-whole-artist"
 link:
   anchor: "supporting-whole-artist"
   label: "Supporting the Whole Artist"
-  icon: "hand-heart"
 color: "orange"
 menu-group: "1"
 header-image:

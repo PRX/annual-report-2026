@@ -4,7 +4,6 @@ title-svg: "08-Awards-and-press"
 link:
   anchor: "awards-press"
   label: "Awards &amp; Press"
-  icon: "trophy"
 color: "violet"
 menu-group: "2"
 awards: true

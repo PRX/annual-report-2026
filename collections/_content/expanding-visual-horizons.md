@@ -5,7 +5,6 @@ title-svg: "04-Expanding-visual-horizons"
 link:
   anchor: "expanding-visual-horizons"
   label: "Expanding Visual Horizons"
-  icon: "list-video"
 color: "violet"
 menu-group: "1"
 header-image:

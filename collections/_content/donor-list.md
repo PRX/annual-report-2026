@@ -3,7 +3,6 @@ title: "Donor Acknowledgements"
 link:
   anchor: "donor-list"
   label: "Donor Acknowledgements"
-  icon: "hand-heart"
 menu-group: "2"
 donor-list: true
 ---

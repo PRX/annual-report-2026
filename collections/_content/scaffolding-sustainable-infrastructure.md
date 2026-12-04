@@ -5,7 +5,6 @@ title-svg: "05-Scaffolding-sustainable-infrastructure"
 link:
   anchor: "scaffolding-sustainable-infrastructure"
   label: "Sustainable Infrastructure"
-  icon: "microchip"
 color: "orange"
 menu-group: "1"
 header-image:

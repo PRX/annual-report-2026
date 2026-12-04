@@ -5,7 +5,6 @@ title-svg: "06-Reaching-local-listeners-nationally"
 link:
   anchor: "reaching-local-listeners-nationally"
   label: "Reaching Local Listeners"
-  icon: "radio-tower"
 color: "teal"
 menu-group: "1"
 header-image:

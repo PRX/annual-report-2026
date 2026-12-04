@@ -5,7 +5,6 @@ title-svg: "03-Championing-human-innovation"
 link:
   anchor: "championing-human-innovation"
   label: "Championing Human Innovation"
-  icon: "mic"
 color: "teal"
 menu-group: "1"
 header-image:

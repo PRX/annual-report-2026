@@ -5,7 +5,6 @@ title-svg: "07-Renewing-public-medias-promise"
 link:
   anchor: "renewing-public-media-promise"
   label: "Renewing Public Media’s Promise"
-  icon: "sprout"
 color: "violet"
 menu-group: "1"
 header-image:
