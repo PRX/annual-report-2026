@@ -1,6 +1,7 @@
 ---
 content-type: "content"
 title: "Expanding Visual Horizons"
+title-svg: "04-Expanding-visual-horizons"
 link:
   anchor: "expanding-visual-horizons"
   label: "Expanding Visual Horizons"
