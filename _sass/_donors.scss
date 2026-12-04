@@ -14,9 +14,7 @@
     list-style: none;
     font-size: 0.875rem;
     break-inside: avoid;
-    margin-bottom: 1.5rem;
-
-    dd {margin: 0;}
+    margin-bottom: 0.625rem; // one line per donor now that locations are hidden
   }
 }
 
@@ -66,6 +64,6 @@
   }
 
   li {
-    margin-bottom: 0.75rem;
+    margin-bottom: 0.625rem;
   }
 }

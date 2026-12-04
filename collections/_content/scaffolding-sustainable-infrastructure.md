@@ -26,7 +26,14 @@ blocks:
   - subhead: "We are innovating to build infrastructure that serves all of public media, not just PRX."
   - text: |
       Growing an audience is just as important as monetizing one. This year, PRX launched [Dovetail Spots](https://medium.com/prxofficial/prx-announces-dovetail-spots-enabling-trades-of-promotional-messages-among-shows-ed43f61502b7), which lets shows trade promotional messages with one another. A locally produced podcast can now reach listeners nationwide by swapping promos with like-minded shows, without a large marketing budget. PRX has the capacity to build this type of technology that stations could not easily develop on their own because of investments from individual donors and foundations alike.
-
+  - quote:
+      text: "<p>The advantage to being a nonprofit tech company in a world where for-profit tech company roadmaps are driven by revenue projections and profit motives — PRX gets to stand in contrast and put our users first, especially public media stations, and we get to build our roadmap around their needs to thrive in digital spaces.</p>"
+      citation: "Brandon Hundt, Director of Technical Product Management"
+      image: img/staff/brandon-tech.webp
+      audio:
+        url: assets/audio/brandon-2.mp3
+        transcript: assets/audio/brandon-tech.vtt
+  - text: |
       Part of our team’s job is to support public media’s future capacity. Many smaller stations have never had access to technology like dynamic ad injection — a Dovetail feature that allows stations to leverage new sponsors and fundraising opportunities across their catalogue, instead of uploading baked-in ads that quickly become outdated. Others have questions about how to bundle their digital assets — like newsletters, podcasts, and displays — to make the most impact. Some larger stations have relied on expensive commercial technology that isn't designed with public media in mind. PRX works with each partner on a person-to-person level to the benefit of the station, the system, and the listener tuning in at home.
   - quote:
       text: "<p>I wanted us to view relationships with stations on the people level first, before the portfolio, or the profit. … So the way that manifests is that we are responsive. Supportive. Thoughtful. Helpful. Available. Resourceful. And fun.</p>"
