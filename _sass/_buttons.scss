@@ -14,7 +14,7 @@
 
   color: var(--_btn-text-color);
 
-  font-weight: bold;
+  font-weight: normal;
   text-transform: uppercase;
   text-decoration: none;
   border: 0;
@@ -45,10 +45,6 @@
     --btn-background-color: #{$violet};
     --btn-background-color--hover: #{mix(black, $violet, 25%)};
     --btn-text-color: #{$white};
-
-    svg path {
-      stroke: currentColor;
-    }
   }
 
   &.orange {
