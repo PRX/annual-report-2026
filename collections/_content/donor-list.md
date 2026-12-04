@@ -1,5 +1,5 @@
 ---
-title: "Thank You"
+title: "Donor Acknowledgements"
 link:
   anchor: "donor-list"
   label: "Donor Acknowledgements"
@@ -7,4 +7,4 @@ link:
 menu-group: "2"
 donor-list: true
 ---
-<p class="text-center">PRX gratefully acknowledges the many individuals, institutions, and foundations that have generously supported our programs and initiatives over the past year.</p>
+<p class="text-center">None of the work PRX does would be possible without the nearly 10,000 individual donors and foundations who support our efforts to take the next steps in reimagining human-centered public-interest media over the last year. <em>Thank you.</em></p>

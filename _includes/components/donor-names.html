@@ -1,0 +1,14 @@
+<ul>
+  {%- for donor in include.donors -%}
+  <li class="donor">
+    <dl>
+      <dt class="donor--name">{{ donor.label }}</dt>
+      {%- if donor.location -%}
+      <dd class="donor--location">{{ donor.location }}</dd>
+      {%- else -%}
+      <dd class="donor--none">Anonymous Location</dd>
+      {%- endif -%}
+    </dl>
+  </li>
+  {%- endfor -%}
+</ul>

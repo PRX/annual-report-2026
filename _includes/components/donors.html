@@ -1,30 +1,33 @@
+{%- comment -%} Individual levels stack; institution levels sit side by side as columns. {%- endcomment -%}
+{%- assign individual_levels = site.data.donor_levels | where: 'type', 'individual' -%}
+{%- assign institution_levels = site.data.donor_levels | where: 'type', 'institution' -%}
+
 <div class="donors-wrapper">
-  {%- for donor_level in site.data.donor_levels -%}
+  {%- for donor_level in individual_levels -%}
   {%- assign donors = site.data.donor_list | where: 'level', donor_level.level -%}
   <section class="donor-list--level">
     <h3 class="donor-list--level-label">
       {{ donor_level.label }}
-      <span class="donor-list--level-range">
-        <span class="min">${{ donor_level.range_min }}</span>
-        {%- if donor_level.range_max -%}
-          <span class="max">${{ donor_level.range_max }}</span>
-        {%- endif -%}
-      </span>
+      {% include components/donor-range.html level=donor_level %}
     </h3>
-    <ul>
-      {%- for donor in donors -%}
-      <li class="donor">
-        <dl>
-          <dt class="donor--name">{{ donor.label }}</dt>
-          {%- if donor.location -%}
-          <dd class="donor--location">{{ donor.location }}</dd>
-          {%- else -%}
-          <dd class="donor--none">Anonymous Location</dd>
-          {%- endif -%}
-        </dl>
-      </li>
-      {%- endfor -%}
-    </ul>
+    {% include components/donor-names.html donors=donors %}
   </section>
   {%- endfor -%}
+
+  {%- if institution_levels.size > 0 -%}
+  <section class="donor-list--level donor-list--institutions">
+    <h3 class="donor-list--level-label">{{ institution_levels.first.label }}</h3>
+    <div class="donor-list--institution-columns">
+      {%- for donor_level in institution_levels -%}
+      {%- assign donors = site.data.donor_list | where: 'level', donor_level.level -%}
+      <section class="donor-list--institution-level">
+        <h4 class="donor-list--level-label">
+          {% include components/donor-range.html level=donor_level %}
+        </h4>
+        {% include components/donor-names.html donors=donors %}
+      </section>
+      {%- endfor -%}
+    </div>
+  </section>
+  {%- endif -%}
 </div>

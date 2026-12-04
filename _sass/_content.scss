@@ -115,13 +115,29 @@ prx-audio-quote {
   picture, img {
     max-width: unset;
   }
+  [slot=citation]:has(picture) {
+    display: flex;
+    align-items: center;
+  }
+  .citation-text {
+    text-align: right;
+  }
+  [slot=citation] picture {
+    flex-shrink: 0;
+    margin-left: 0.75rem;
+  }
   img {
+    display: block;
     border-radius: 50%;
     aspect-ratio: 1;
-    width: 50px;
+    object-fit: cover;
+    width: 64px;
     height: auto;
-    margin-left: .25rem;
     border: 2px solid rgba(255,255,255,0.2);
+
+    @media (min-width: 768px) {
+      width: 88px;
+    }
   }
 }
 
@@ -158,7 +174,6 @@ prx-audio-quote {
       margin-bottom: 0;
       color: $navy;
 
-       a {color: $navy;}
 
       @media (min-width: 768px) {
         font-size: 1rem;

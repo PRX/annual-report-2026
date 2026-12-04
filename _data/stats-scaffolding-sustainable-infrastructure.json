@@ -10,7 +10,7 @@
       },
       {
         "breakpoint": "sm",
-        "value": "1 / 7 / span 4 / -1"
+        "value": "1 / 7 / span 1 / -1"
       }
     ]
   },
@@ -25,13 +25,13 @@
       },
       {
         "breakpoint": "sm",
-        "value": "2 / 1 / span 3 / span 6"
+        "value": "1 / 1 / span 1 / span 6"
       }
     ]
   },
   {
     "heading": "32",
-    "description": "new station-based broadcast shows use automated delivery",
+    "description": "new station-based broadcast shows use automated delivery, easing the technical strain for their newsrooms",
     "type": "this-year",
     "color": "yellow",
     "positions": [

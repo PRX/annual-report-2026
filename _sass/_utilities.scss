@@ -1,7 +1,11 @@
 a:link,
 a:visited {
-  color: $navy;
+  color: $orange-700;
   text-underline-offset: 0.125em;
+
+  &:where(:hover, :focus-visible) {
+    color: $navy;
+  }
 
   &.orange {
     color: $orange;

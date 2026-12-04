@@ -11,6 +11,9 @@
     </h2>
     {%- endif %}
     {{ content.content }}
+    {%- if content.video -%}
+    <div class="content-video">{{ content.video }}</div>
+    {%- endif -%}
     {%- for quote in content.quotes -%}
     <div class="content-quote">
       {% include components/quote.html

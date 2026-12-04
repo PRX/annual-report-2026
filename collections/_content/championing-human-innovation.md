@@ -27,6 +27,7 @@ blocks:
   - quote:
       text: "<p>There's no way I would be able to do the work that I do without Radiotopia. Only a humane, artist-focused nonprofit could allocate resources to such a laborious, time-intensive project like <i>Articles of Interest</i>. Armed with Radiotopia's steadfast support, along with the intelligence and curiosity of our listeners, I'm emboldened to wander down uncharted alleys and discover riveting, undiscovered stories.</p>"
       citation: "Avery Trufelman, Host of <i>Articles of Interest</i>"
+      image: img/staff/avery.jpg
       audio:
         url: assets/audio/avery-trufelman-aoi.mp3
         transcript: assets/audio/avery-trufelman-aoi.vtt
@@ -35,7 +36,8 @@ blocks:
       PRX carries this sensibility of advancing human-centered media in the public interest across our work, whether it’s with a one-person production team or organizations guiding national discourse. Ahead of America’s 250th anniversary, PRX Productions worked with the National Constitution Center to create [_Pursuit: A Founders' Guide to Happiness_](https://constitutioncenter.org/news-debate/podcasts/pursuit-the-founders-guide-to-happiness). The series explored what the founders really meant by "the pursuit of happiness,” and featured iconic documentarian Ken Burns, leading scholars, and talented actors bringing historical figures like George Washington and Phillis Wheatley to life.
   - quote:
       text: "<p>We could have generated AI voices to be George Washington or Phillis Wheatley or Alexander Hamilton, but our sensibility is that that would have been the wrong decision. We instead hired actors to play about a dozen different roles within the production.</p>"
-      citation: "Genevieve Sponsler, Lead Senior Producer and Senior Director of PRX Productions"
+      citation: "Genevieve Sponsler, Lead Senior Producer & Senior Director of PRX Productions"
+      image: img/staff/genevieve.jpg
       audio:
         url: assets/audio/genevieve-sponsler.mp3
         transcript: assets/audio/genevieve-sponsler.vtt

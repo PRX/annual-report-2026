@@ -3,20 +3,18 @@
 }
 
 .donor-list--level ul {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, 150px);
-  grid-template-rows: 1fr;
-  grid-column-gap: 1.5rem;
-  grid-row-gap: 1.5rem;
+  // Names run down each column, then continue in the next one.
+  columns: 300px;
+  column-gap: 1.5rem;
 
-  align-items: start;
-  justify-content: start;
-
+  margin: 0;
   padding-left: 0;
 
   li {
     list-style: none;
     font-size: 0.875rem;
+    break-inside: avoid;
+    margin-bottom: 1.5rem;
 
     dd {margin: 0;}
   }
@@ -27,12 +25,16 @@
   margin-bottom: 1rem;
   padding-bottom: 0.5rem;
   letter-spacing: normal;
-  color: $navy;
+  color: $violet;
 
   border-bottom: 1px solid;
   border-image-slice: 1;
   border-width: 1;
   border-image-source:  linear-gradient(to right, $violet, $cyan, $yellow, $orange, $navy);
+}
+
+.donor-list--level-range {
+  color: $orange-700;
 }
 
 .donor--name {
@@ -43,18 +45,27 @@
   line-height: 1;
 }
 
-.donor:nth-of-type(3n+2) {
-  .donor--name {
-    --_donor-color: #{$violet};
-  }
-}
-
-.donor:nth-of-type(3n+3) {
-  .donor--name {
-    --_donor-color: #{$orange-700};
-  }
-}
-
 .donor-list--level-range .max::before {
   content: '-';
+}
+
+// Institutions: one column per giving level.
+.donor-list--institution-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 1.5rem;
+  align-items: start;
+
+  .donor-list--level-label {
+    margin-top: 0;
+    font-size: 1rem;
+  }
+
+  ul {
+    columns: auto; // one list per column, no further splitting
+  }
+
+  li {
+    margin-bottom: 0.75rem;
+  }
 }

@@ -15,15 +15,12 @@ blocks:
   - subhead: "A new vision for public media requires work that is both relational and structural."
   - text: |
       Our industry is built on a truism that almost anyone can make a podcast. The medium has exploded in growth since its start two decades ago, but the voices most prominently elevated and well-compensated have too often excluded voices outside of the dominant culture. That is starting to change — and it is central to reimagining our civic space and the next iteration of media in the public interest.
-  - quote:
-      text: "<p>To disrupt a system, we needed to be intentional about the invitation, the space we prepared, and the experience once they arrived.</p>"
-      citation: "Byron Green, EVP People &amp; Culture"
-      image: img/staff/byron.webp
   - text: |
-      PRX learning experiences, like our partnership with Apple to host [Podcast Summits](https://medium.com/prxofficial/2026-podcast-creator-summit-in-london-in-photos-c66068fe2d1a) with WABE in Atlanta and Audio UK in London this year, bring in creators and knowledge holders from every corner of the podcast ecosystem. Our London summit was our first held overseas and sold out within 24 hours, drawing attendees from across the UK and Ireland. The summit’s design thinking workshop was our largest to date and focused on designing a podcast tapping into the cultural zeitgeist of London.
+      PRX learning experiences, like our partnership with Apple to host [Podcast Summits](https://medium.com/prxofficial/2026-podcast-creator-summit-in-london-in-photos-c66068fe2d1a) with WABE in Atlanta and Audio UK in London this year, bring in producers and knowledge holders from every corner of the podcast ecosystem. Our London summit was our first such gathering held overseas and sold out within 24 hours, drawing attendees from across the UK and Ireland. The summit’s design thinking workshop was our largest to date and focused on designing a podcast tapping into the cultural zeitgeist of London.
   - quote:
       text: "<p>One of my major highlights for 2026 has to be the Podcast Creator Summit organized by PRX, most especially the Design Thinking Workshop. I felt and I saw how intentionally PRX took their time to curate the whole experience. Even though it was two days, it has just changed my view on everything. I also had the opportunity to attend the Podcast Creator Summit. Listening to different creators across different genres and styles of podcasts, sharing major insights and information — it's an experience I would definitely want to go over, over and over again. I'm really grateful to PRX for the opportunity.</p>"
       citation: "Teejay Ameen, Broadcast Journalist &amp; UK Podcast Summit Participant"
+      image: img/staff/teejay.jpg
       audio:
         url: assets/audio/teejay-ameen-summit.mp3
         transcript: assets/audio/teejay-ameen-summit.vtt
@@ -32,6 +29,7 @@ blocks:
   - quote:
       text: "<p>I've worked in broadcasting for quite a few years, but one of the things I really enjoyed about the workshop was having the time and space to think differently about the work that I do — working with other creators, sharing ideas, testing them out, and learning from people who approach storytelling in quite different ways. And then having the podcast festival straight afterwards was amazing for building my networks, and I've got some paid work out of that too. A lot of my work involves helping young people and communities tell their own stories, so thinking more about the audience and how we involve people in the creative process was really valuable to me. It was also just lovely to spend a few days with people who are equally passionate about audio and, and storytelling in general. So yeah, I'm really grateful for PRX for the opportunity, and I hope we'll see them back in the UK again soon.</p>"
       citation: "John Offord, Audio Producer &amp; UK Podcast Summit Participant"
+      image: img/staff/john.jpg
       audio:
         url: assets/audio/john-offord-summit.mp3
         transcript: assets/audio/john-offord-summit.vtt

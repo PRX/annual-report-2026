@@ -14,7 +14,6 @@
     {% if info_tiles and info_tiles != empty %}
       {% assign class_name = include.class | default: "financial-section" %}
       {% include components/info-tiles.html
-        heading=heading
         class=class_name
       %}
     {% endif %}
