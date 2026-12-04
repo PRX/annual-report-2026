@@ -3,7 +3,7 @@ content-type: "content"
 title: "Scaffolding Sustainable Infrastructure"
 title-svg: "05-Scaffolding-sustainable-infrastructure"
 link:
-  anchor: "scaffolding-sustainable-infrastructure"
+  anchor: "sustainable-infrastructure"
   label: "Sustainable Infrastructure"
 color: "orange"
 menu-group: "1"

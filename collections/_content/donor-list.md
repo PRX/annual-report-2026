@@ -1,7 +1,7 @@
 ---
 title: "Donor Acknowledgements"
 link:
-  anchor: "donor-list"
+  anchor: "donor-acknowledgements"
   label: "Donor Acknowledgements"
 menu-group: "2"
 donor-list: true

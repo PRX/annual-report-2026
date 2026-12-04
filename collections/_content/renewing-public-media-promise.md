@@ -3,7 +3,7 @@ content-type: "content"
 title: "Renewing Public Media’s Promise"
 title-svg: "07-Renewing-public-medias-promise"
 link:
-  anchor: "renewing-public-media-promise"
+  anchor: "renewing-public-medias-promise"
   label: "Renewing Public Media’s Promise"
 color: "violet"
 menu-group: "1"

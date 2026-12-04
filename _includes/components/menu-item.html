@@ -4,6 +4,10 @@
     class="menu-link"
     role="menuitem"
   >
+    {%- if include.svg %}
+    {% include components/section-title.html svg=include.svg label=include.label %}
+    {%- else %}
     <span>{{ include.label }}</span>
+    {%- endif %}
   </a>
 </li>
