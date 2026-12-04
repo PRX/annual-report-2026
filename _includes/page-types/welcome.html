@@ -1,6 +1,12 @@
 <section id="{{ welcome.link.anchor | default: welcome.slug }}" class="container welcome teal">
   <div class="welcome-header">
-    <h2 class="welcome-title">{{ welcome.title }}</h2>
+    <h2 class="welcome-title">
+      {%- if welcome.title-svg -%}
+      {% include components/section-title.html svg=welcome.title-svg label=welcome.title %}
+      {%- else -%}
+      {{ welcome.title }}
+      {%- endif -%}
+    </h2>
   </div>
   <div class="welcome-main">
     <div class="welcome-content">

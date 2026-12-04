@@ -1,5 +1,6 @@
 ---
 title: "Awards &amp; Press"
+title-svg: "08-Awards-and-press"
 link:
   anchor: "awards-press"
   label: "Awards &amp; Press"

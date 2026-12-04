@@ -22,7 +22,11 @@
           {% include {{ icon_path }} %}
         </span>
         {%- endif -%}
+        {%- if content.title-svg -%}
+        {% include components/section-title.html svg=content.title-svg label=content.title %}
+        {%- else -%}
         {{ content.title }}
+        {%- endif -%}
       </h2>
     </div>
     {%- if content.blocks -%}

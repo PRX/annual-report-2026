@@ -1,6 +1,7 @@
 ---
 content-type: "content"
 title: "Reaching Local Listeners Nationally"
+title-svg: "06-Reaching-local-listeners-nationally"
 link:
   anchor: "reaching-local-listeners-nationally"
   label: "Reaching Local Listeners"

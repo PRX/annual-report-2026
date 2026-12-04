@@ -1,6 +1,7 @@
 ---
 content-type: "content"
 title: "Championing Human Innovation"
+title-svg: "03-Championing-human-innovation"
 link:
   anchor: "championing-human-innovation"
   label: "Championing Human Innovation"

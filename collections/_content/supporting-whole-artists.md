@@ -1,6 +1,7 @@
 ---
 content-type: "content"
 title: "Supporting the Whole Artist"
+title-svg: "02-Supporting-the-whole-artist"
 link:
   anchor: "supporting-whole-artist"
   label: "Supporting the Whole Artist"

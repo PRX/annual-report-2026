@@ -1,6 +1,7 @@
 ---
 content-type: "content"
 title: "Renewing Public Media’s Promise"
+title-svg: "07-Renewing-public-medias-promise"
 link:
   anchor: "renewing-public-media-promise"
   label: "Renewing Public Media’s Promise"
