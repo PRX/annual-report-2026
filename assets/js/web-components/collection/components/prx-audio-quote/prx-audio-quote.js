@@ -19,6 +19,10 @@ export class PrxAudioQuote {
                 const words = textContent.split(/\s+/); // Split text into words by whitespace
                 // Create a DocumentFragment to efficiently build the new content
                 const fragment = document.createDocumentFragment();
+                // Keep the space between this text and a preceding element (e.g. a link).
+                if (/^\s/.test(node.textContent)) {
+                  fragment.appendChild(document.createTextNode(' '));
+                }
                 words.forEach((word, index) => {
                     // Avoid creating spans for empty strings if multiple spaces were present.
                     if (word.length > 0) {

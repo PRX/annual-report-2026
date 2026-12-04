@@ -195,10 +195,6 @@ cite {
   justify-self: end;
 
   color: var(--_cite--color);
-
-  &::before {
-    content: '\2014\00a0';
-  }
 }
 
 .play-button {
