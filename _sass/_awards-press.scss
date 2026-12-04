@@ -1,23 +1,12 @@
 .awards-press-wrapper {
-  @media (min-width: 768px) {
-    display: flex;
-    gap: 3rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: 2rem;
+
+  @media (min-width: 900px) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 2.5rem;
     align-items: start;
-  }
-
-  .awards-group {
-    flex-grow: 1;
-    flex-basis: 0;
-  }
-
-  .press-group {
-    flex-grow: 2;
-    flex-basis: 0;
-  }
-
-  .appearances-group {
-    flex-grow: 1;
-    margin-top: 2rem;
   }
 
   .awards-press-intro {

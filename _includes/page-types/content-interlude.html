@@ -5,7 +5,15 @@
   </figure>
   {%- endif -%}
   <div class="content-wrapper{{- ' ' -}}{{- content.color if content.color -}}">
+    {%- if content.title-svg %}
+    <h2 class="content-title">
+      {% include components/section-title.html svg=content.title-svg label=content.title %}
+    </h2>
+    {%- endif %}
     {{ content.content }}
+    {%- if content.video -%}
+    <div class="content-video">{{ content.video }}</div>
+    {%- endif -%}
     {%- for quote in content.quotes -%}
     <div class="content-quote">
       {% include components/quote.html

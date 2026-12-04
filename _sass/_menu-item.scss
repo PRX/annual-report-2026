@@ -27,35 +27,13 @@
   color: $white;
   text-decoration: none;
 
-  .icon {
-    width: 24px;
-    height: 24px;
-  }
-
-  svg {
-    path {
-      stroke: $blue-500;
-    }
-  }
-
   &:link,
   &:visited {
     color: $blue-500;
   }
 
-  &.icon {
-    font-weight: bold;
-    text-transform: uppercase;
-  }
-
   &:hover {
     background: linear-gradient(to right, $navy, $blue);
     color: $white;
-
-    svg {
-      path {
-        stroke: $white;
-      }
-    }
   }
 }

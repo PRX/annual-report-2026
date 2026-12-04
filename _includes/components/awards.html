@@ -1,5 +1,24 @@
-{% assign max_item_count = site.data.awards | size %}
 <div class="awards-press-wrapper">
+  {%- if site.data.appearances -%}
+  <aside class="appearances-group" data-link-type="appearances">
+    <header>
+      <h3>Major Appearances</h3>
+      {%- if include.appearances_title -%}
+      <p class="awards-press-intro">{{ include.appearances_title }}</p>
+      {%- endif -%}
+    </header>
+    <ul>
+      {% for appearance in site.data.appearances %}
+      <li>
+        {%- if appearance.prefix %}{{ appearance.prefix }} {% endif -%}
+        <a href="{{ appearance.link }}">{{ appearance.label }}</a>
+        {%- if appearance.suffix %} <span class="appearance-suffix">{{ appearance.suffix }}</span>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </aside>
+  {%- endif -%}
+
   <aside class="awards-group" data-link-type="awards">
     <header>
       <h3>Awards Highlights</h3>
@@ -33,22 +52,3 @@
     </ul>
   </aside>
 </div>
-
-{%- if site.data.appearances -%}
-<div class="awards-press-wrapper">
-  <aside class="appearances-group" data-link-type="appearances">
-    <header>
-      <h3>{{ include.appearances_title | default: "Major Appearances" }}</h3>
-    </header>
-    <ul>
-      {% for appearance in site.data.appearances %}
-      <li>
-        {%- if appearance.prefix %}{{ appearance.prefix }} {% endif -%}
-        <a href="{{ appearance.link }}">{{ appearance.label }}</a>
-        {%- if appearance.suffix %} <span class="appearance-suffix">{{ appearance.suffix }}</span>{% endif %}
-      </li>
-      {% endfor %}
-    </ul>
-  </aside>
-</div>
-{%- endif -%}

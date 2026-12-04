@@ -1,6 +1,6 @@
 [
   {
-    "heading": "$8,387,118",
+    "heading": "$5,692,289",
     "description": "Underwriting",
     "type": "revenue",
     "color": "orange",
@@ -15,7 +15,7 @@
     ]
   },
   {
-    "heading": "$8,560,830",
+    "heading": "$7,828,425",
     "description": "Operating Activities",
     "type": "revenue",
     "color": "cyan",
@@ -30,7 +30,7 @@
     ]
   },
   {
-    "heading": "$3,347,057",
+    "heading": "$2,837,809",
     "description": "Grants",
     "type": "revenue",
     "color": "yellow",
@@ -45,7 +45,7 @@
     ]
   },
   {
-    "heading": "$2,416,885",
+    "heading": "$2,312,214",
     "description": "Individual Gifts & Major Donors",
     "type": "revenue",
     "color": "blue",
@@ -57,7 +57,7 @@
     ]
   },
   {
-    "heading": "$4,326,674",
+    "heading": "$4,826,366",
     "description": "Other",
     "type": "revenue",
     "color": "navy",
@@ -72,7 +72,7 @@
     ]
   },
   {
-    "heading": "$12,026,684",
+    "heading": "$6,374,812",
     "description": "Support for Creators",
     "type": "expense",
     "color": "orange",
@@ -87,7 +87,7 @@
     ]
   },
   {
-    "heading": "$13,223,021",
+    "heading": "$14,406,516",
     "description": "Content Production and Distribution",
     "type": "expense",
     "color": "cyan",
@@ -102,7 +102,7 @@
     ]
   },
   {
-    "heading": "$1,293,413",
+    "heading": "$1,431,349",
     "description": "Fundraising",
     "type": "expense",
     "color": "blue",
@@ -114,7 +114,7 @@
     ]
   },
   {
-    "heading": "$1,506,701",
+    "heading": "$1,320,325",
     "description": "Administrative",
     "type": "expense",
     "color": "yellow",

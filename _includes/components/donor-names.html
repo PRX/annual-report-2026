@@ -1,0 +1,6 @@
+<ul>
+  {%- comment -%} Locations stay in _data/donor_list.json but aren't shown. {%- endcomment -%}
+  {%- for donor in include.donors -%}
+  <li class="donor"><span class="donor--name">{{ donor.label }}</span></li>
+  {%- endfor -%}
+</ul>

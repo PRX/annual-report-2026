@@ -1,7 +1,11 @@
 a:link,
 a:visited {
-  color: $navy;
+  color: $orange-700;
   text-underline-offset: 0.125em;
+
+  &:where(:hover, :focus-visible) {
+    color: $navy;
+  }
 
   &.orange {
     color: $orange;
@@ -16,6 +20,14 @@ h2 {
   font-size: 1.75rem;
   font-weight: 900;
   margin-bottom: 1.5rem;
+}
+
+.section-title-svg {
+  display: inline-block;
+  vertical-align: middle;
+  width: auto;
+  max-width: 100%;
+  height: 1em;
 }
 
 p {

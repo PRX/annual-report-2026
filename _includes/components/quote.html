@@ -7,9 +7,10 @@
 
     {%- if include.citation  -%}
     <span slot="citation">
-      {{ include.citation }}
+      <span class="citation-text">&mdash;&nbsp;{{ include.citation }}</span>
       {%- if include.image  -%}
-        {% picture quote-image {{ include.image }} --alt Photo of {{ include.citation }} %}
+        {%- assign image_alt = include.alt | default: include.citation | strip_html | strip -%}
+        {% picture quote-image {{ include.image }} --alt Photo of {{ image_alt }} %}
       {%- endif -%}
     </span>
     {%- endif -%}

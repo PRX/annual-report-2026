@@ -4,12 +4,10 @@
     class="menu-link"
     role="menuitem"
   >
-    {%- if include.icon -%}
-    <span class="icon">
-      {%- capture icon_path %}svg/icons/{{ include.icon }}.svg{% endcapture -%}
-      {% include {{ icon_path }} %}
-    </span>
-    {%- endif -%}
+    {%- if include.svg %}
+    {% include components/section-title.html svg=include.svg label=include.label %}
+    {%- else %}
     <span>{{ include.label }}</span>
+    {%- endif %}
   </a>
 </li>
