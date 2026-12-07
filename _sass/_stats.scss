@@ -1,6 +1,48 @@
 .stats {
-  max-width: 1600px;
+  max-width: calc(960px + 4rem); // close to the 800px story column
   margin-inline: auto;
   margin-block: 6rem 3rem;
   padding-inline: 2rem;
+}
+
+// Story and welcome stats (not the Finances tiles): no color blocks, just a
+// big number under a thick rule in the tile's color.
+.stats .info-tile-grid {
+  grid-template-columns: minmax(0, 1fr); // stacked on phones
+  gap: 2rem 2.5rem;
+
+  // Side by side in one row on wider screens. A tile whose text runs past
+  // three lines (marked .is-long by assets/js/stats.js) drops below the
+  // row at full width.
+  @media (min-width: 768px) {
+    display: flex;
+    flex-wrap: wrap;
+
+    > .info-tile {
+      flex: 1 1 0;
+      min-width: 0;
+    }
+
+    > .info-tile.is-long {
+      flex-basis: 100%;
+      order: 1;
+    }
+  }
+}
+
+.stats .info-tile {
+  grid-area: auto; // ignore the block layout positions in _data/stats-*.json
+  align-content: start; // numbers line up at the top
+  padding: 1rem 0 0;
+  border-top: 8px solid var(--_info-tile--bg-color);
+  border-radius: 0;
+  background: none;
+  color: $navy;
+
+  h3 {
+    margin-block-start: 0;
+    // Scales with the column so longer figures like "39.5 million" stay on one line.
+    font-size: clamp(2rem, 12cqi, 3.25rem);
+    line-height: 1.1;
+  }
 }
