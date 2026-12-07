@@ -65,6 +65,7 @@
   grid-column: wide;
   justify-self: center;
   margin-bottom: 0;
+  font-size: clamp(1.5rem, 4cqi, 2.5rem); // same as the story section titles
 }
 
 .welcome > .stats {

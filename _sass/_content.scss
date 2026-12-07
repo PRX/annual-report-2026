@@ -306,3 +306,8 @@ prx-audio-quote {
     filter: saturate(100%);
   }
 }
+
+// The intro's "2026 at PRX" title, larger than the other section titles.
+#intro h2 {
+  font-size: clamp(2.25rem, 6vw, 3.25rem);
+}
