@@ -13,9 +13,25 @@
 }
 
 .content-header-image {
-  margin: -3rem -3rem 3rem;
-  height: 90vh;
+  container-type: inline-size;
+  container-name: header-image;
+  --aspect-ratio: calc( 4000 / 2253 );
+  margin: -3rem -3rem 3rem; // for link jumping
+  aspect-ratio: var(--aspect-ratio);
   clip-path: inset(0);
+  background-color: $cyan;
+  
+  &::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    --gradient-top: min((100cqw - var(--nav-expanded)) / var(--aspect-ratio), 100lvh);
+    left: var(--nav-expanded);
+    background: linear-gradient(to bottom, #888 var(--gradient-top), #fff), radial-gradient(closest-side, #fff, #999 40%) 0/ 1em 1em;
+    background-blend-mode: multiply;
+    mix-blend-mode: screen;
+    filter: contrast(21);
+  }
 
   picture {
     display: contents;
@@ -28,7 +44,8 @@
     width: calc(100% - var(--nav-expanded));
     max-width: none;
     height: 100lvh;
-    object-fit: cover;
+    object-fit: contain;
+    object-position: top;
   }
 }
 
@@ -48,20 +65,7 @@
   .content-header-image > picture img {
     animation: content-header-image-fade ease-in both;
     animation-timeline: --header-image;
-    animation-range: entry 0% contain 10%;
-  }
-}
-
-@media (max-width: 767px) {
-  .content-header-image {
-    height: auto;
-    aspect-ratio: 4000 / 2253;
-
-    img {
-      top: 72px;
-      height: auto;
-      aspect-ratio: 4000 / 2253;
-    }
+    animation-range: entry 50% contain 100%;
   }
 }
 
