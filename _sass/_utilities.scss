@@ -22,6 +22,10 @@ h2 {
   margin-bottom: 1.5rem;
 }
 
+h2:has(.section-title-svg) {
+  margin-top: 0;
+}
+
 .section-title-svg {
   display: inline-block;
   vertical-align: middle;
