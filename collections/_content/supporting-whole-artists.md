@@ -26,14 +26,7 @@ blocks:
   - photos:
       - url: img/content/supporting-whole-artist/xpro2031-1.jpg
         alt: "Black-and-white photo of two people speaking into microphones on a dark stage, with audience members silhouetted in the foreground."
-        caption: Hrishikesh Hirway and actor Adam Scott at Tribeca Festival in June 2026. 
-      - url: img/content/supporting-whole-artist/ear-hustle-town-hall-seattle-24.jpg
-        alt: "Two people performing at a table on a dimly lit stage beneath a large projected black-and-white image of a prison cell block."
-      - url: img/content/supporting-whole-artist/dscf3613.jpg
-        alt: "A person laughing into a microphone, seated in front of a lit “on air” sign beside a stack of books."
-      - url: img/content/supporting-whole-artist/dscf3664.jpg
-        alt: "Three people in armchairs recording a conversation at microphones in front of a lit “on air” sign."
-
+        caption: Hrishikesh Hirway
   - subhead: "We invest in creators’ success — with us and beyond our scope."
   - text: |
       PRX partnerships are long-term. Creators often return for second and third projects because they value our staff’s expertise and commitment to quality. Defector Media’s Alex Sujong Laughlin worked closely with the Radiotopia team this year to figure out her next career move after handing off [_Normal Gossip_](https://defector.com/normal-gossip-podcast), a proud member of Radiotopia, to new host Rachelle Hampton and producer Se'era Spragley Ricks. Alex and Defector launched two new shows with PRX since then: [_Try Hard_](https://www.radiotopia.fm/podcasts/try-hard) and [_Only if You Get Caught_](https://www.radiotopia.fm/podcasts/only-if-you-get-caught), hosted by Patrick Redford.
