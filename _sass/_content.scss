@@ -52,6 +52,19 @@
   }
 }
 
+@media (max-width: 767px) {
+  .content-header-image {
+    height: auto;
+    aspect-ratio: 4000 / 2253;
+
+    img {
+      top: 72px;
+      height: auto;
+      aspect-ratio: 4000 / 2253;
+    }
+  }
+}
+
 @keyframes content-header-image-fade {
   from {
     opacity: 0;

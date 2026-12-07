@@ -97,6 +97,18 @@
   }
 }
 
+@media (max-width: 767px) {
+  .hero {
+    min-height: calc(72px + 100vw * 1126 / 2000);
+  }
+
+  .hero-image img {
+    top: 72px;
+    height: auto;
+    aspect-ratio: 2000 / 1126;
+  }
+}
+
 #hero-aurora {
   display: grid;
   position: absolute;
