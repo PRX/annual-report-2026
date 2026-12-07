@@ -4,7 +4,7 @@ title: "Scaffolding Sustainable Infrastructure"
 title-svg: "05-Scaffolding-sustainable-infrastructure"
 link:
   anchor: "sustainable-infrastructure"
-  label: "Sustainable Infrastructure"
+  label: "Scaffolding Sustainable Infrastructure"
 color: "orange"
 menu-group: "1"
 header-image:

@@ -3,7 +3,7 @@ title: "Donor Acknowledgements"
 title-svg: "16-Donor-acknowledgements"
 link:
   anchor: "donor-acknowledgements"
-  label: "Donor Acknowledgements"
+  label: "Donor Acknowledgments"
 menu-group: "2"
 donor-list: true
 ---

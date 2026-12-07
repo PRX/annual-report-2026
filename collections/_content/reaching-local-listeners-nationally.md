@@ -4,7 +4,7 @@ title: "Reaching Local Listeners Nationally"
 title-svg: "06-Reaching-local-listeners-nationally"
 link:
   anchor: "reaching-local-listeners"
-  label: "Reaching Local Listeners"
+  label: "Reaching Local Listeners Nationally"
 color: "teal"
 menu-group: "1"
 header-image:
