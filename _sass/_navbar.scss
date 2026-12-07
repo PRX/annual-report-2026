@@ -30,11 +30,11 @@
   }
 
   .label {
-    display: none;
+    display: block;
+  }
 
-    @media (min-width: 480px) {
-      display: block;
-    }
+  .navbar-buttons .btn {
+    border: 1px solid $navy;
   }
 
  /* @media (min-width: 768px) {

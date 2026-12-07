@@ -12,9 +12,9 @@ presets:
     formats: [webp, original] # Order matters!
     widths: [200, 400, 800, 1200, 1600] # Image widths, in pixels.
     format_quality:
-      webp: 100
-      avif: 100
-      jp2: 100
+      webp: 80
+      avif: 80
+      jp2: 80
 
   full_width:
     size: 100vw
@@ -23,15 +23,24 @@ presets:
     formats: [webp, original]
     widths: [1200, 1600, 2400, 3600]
     fallback_width: 500 # The default is 800, which is probably too big.
+    attributes:
+      img: 'fetchpriority="high"'
     size: 200vw
     sizes:
       wide: 2400px
     formats:  [webp, original]
     dimension_attributes: true
     format_quality:
-      webp: 100
-      avif: 100
-      jp2: 100
+      webp: 80
+      avif: 80
+      jp2: 80
+
+  hero-preload:
+    markup: naked_srcset
+    formats: [webp]
+    widths: [1200, 1600, 2400, 3600]
+    format_quality:
+      webp: 80
 
   show-featured-image:
     formats: [webp, original]
@@ -45,9 +54,9 @@ presets:
     formats:  [webp, original]
     dimension_attributes: true
     format_quality:
-      webp: 100
-      avif: 100
-      jp2: 100
+      webp: 80
+      avif: 80
+      jp2: 80
 
   section-header-image:
     formats: [webp, original]
@@ -58,21 +67,19 @@ presets:
     size: 100vw
     dimension_attributes: true
     format_quality:
-      webp: 100
+      webp: 80
 
   quote-image:
     formats: [webp, original]
-    widths: [250, 300, 360, 416]
-    fallback_width: 300 # The default is 800, which is probably too big.
+    widths: [120, 240, 360]
+    fallback_width: 240
     attributes:
       img: 'loading="lazy"'
-    size: calc(100vw - 8rem)
-    sizes:
-      tablet: 300px
+    size: 120px
     class: "quote-image"
     formats:  [webp, original]
     dimension_attributes: true
     format_quality:
-      webp: 100
-      avif: 100
-      jp2: 100
+      webp: 80
+      avif: 80
+      jp2: 80

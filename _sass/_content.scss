@@ -14,7 +14,7 @@
 
 .content-header-image {
   margin: -3rem -3rem 3rem;
-  height: 125svh;
+  height: 90vh;
   clip-path: inset(0);
 
   picture {
@@ -49,6 +49,19 @@
     animation: content-header-image-fade ease-in both;
     animation-timeline: --header-image;
     animation-range: entry 0% contain 10%;
+  }
+}
+
+@media (max-width: 767px) {
+  .content-header-image {
+    height: auto;
+    aspect-ratio: 4000 / 2253;
+
+    img {
+      top: 72px;
+      height: auto;
+      aspect-ratio: 4000 / 2253;
+    }
   }
 }
 

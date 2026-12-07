@@ -1,6 +1,6 @@
 .hero {
   position: relative;
-  min-height: 100svh;
+  min-height: 90svh;
   isolation: isolate;
   display: grid;
   grid-template-columns: var(--nav-expanded) 1fr;
@@ -72,8 +72,13 @@
   position: absolute;
   inset: 0;
   z-index: -1;
+  clip-path: inset(0);
 
   /*mask-image: linear-gradient(to top, transparent, black 10%);*/
+
+  picture {
+    display: contents;
+  }
 
   img {
     animation-name: hero-card-image-zoom;
@@ -82,20 +87,25 @@
     animation-timing-function: ease-out;
     animation-direction: alternate;
 
-    position: absolute;
-    inset: 0px;
-    box-sizing: border-box;
-    padding: 0px;
-    border: none;
-    margin: auto;
-    display: block;
-    width: 0px;
-    height: 0px;
-    min-width: 100%;
-    max-width: 100%;
-    min-height: 100%;
-    max-height: 100%;
+    position: fixed;
+    top: 0;
+    left: var(--nav-expanded);
+    width: calc(100% - var(--nav-expanded));
+    max-width: none;
+    height: 100lvh;
     object-fit: cover;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero {
+    min-height: calc(72px + 100vw * 1126 / 2000);
+  }
+
+  .hero-image img {
+    top: 72px;
+    height: auto;
+    aspect-ratio: 2000 / 1126;
   }
 }
 
