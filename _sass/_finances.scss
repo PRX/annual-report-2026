@@ -17,3 +17,14 @@
   flex-grow: 1;
   width: 100%;
 }
+
+// Financials on phones: every tile the same size, with room for a two-line label.
+.financials--statement .info-tile {
+  @container info-tile-grid (width < #{map-get($info-tile-grid-breakpoints, 'sm')}) {
+    grid-area: auto / 1 / span 1 / -1;
+
+    p {
+      min-height: 2.5em; // two lines at line-height 1.25
+    }
+  }
+}

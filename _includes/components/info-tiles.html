@@ -18,6 +18,9 @@
   {%- if info_tile.color -%}
     {%- capture attrs %}{{ attrs }} data-color="{{- info_tile.color -}}"{% endcapture -%}
   {%- endif -%}
+  {%- if info_tile.size -%}
+    {%- capture attrs %}{{ attrs }} data-size="{{- info_tile.size -}}"{% endcapture -%}
+  {%- endif -%}
   <div class="info-tile"{{ attrs }}>
     <h3>{{ info_tile.heading }}</h3>
     <p>{{ info_tile.description }}</p>

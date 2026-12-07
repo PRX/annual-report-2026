@@ -80,6 +80,23 @@ $info-tile-grid-columns: 12;
     font-size: clamp(1em, calc(12.5cqi + 0.125rem), 3em);
   }
 
+  // A wide tile whose number shouldn't outweigh the bigger figures above it:
+  // keep the number at half-tile size and trim the space above it.
+  // Only when the tile is wide; on phones every tile is full width.
+  &[data-size="short"] :where(h3, h4) {
+    @container info-tile (width >= 480px) {
+      margin-block-start: 0.5em;
+      font-size: clamp(1em, calc(6.25cqi + 0.125rem), 3em);
+    }
+  }
+
+  // A little more room above the number, on wider screens only.
+  &[data-size="tall"] :where(h3, h4) {
+    @container info-tile-grid (width >= #{map-get($info-tile-grid-breakpoints, 'sm')}) {
+      margin-block-start: 3.5em;
+    }
+  }
+
   &[data-color="blue"] {
     --info-tile--bg-color: #{$blue};
     --info-tile--color: #{$white};

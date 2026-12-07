@@ -1,5 +1,6 @@
 ---
 title: "Donor Acknowledgements"
+title-svg: "16-Donor-acknowledgements"
 link:
   anchor: "donor-acknowledgements"
   label: "Donor Acknowledgements"
