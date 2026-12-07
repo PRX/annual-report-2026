@@ -46,16 +46,29 @@
   margin: 0;
 
   .content-title {
+    position: relative;
     min-width: 0;
-    max-width: calc(100% + 4rem); // long titles shrink to fit instead of running off the art
-    // The padding gives the soft glow room to fade out completely; the
-    // negative margin keeps the title where it was. Without it the browser
-    // cuts the glow off at the title's edges, leaving a faint rectangle.
-    margin: -2rem;
-    padding: 2rem;
+    max-width: 100%; // long titles shrink to fit instead of running off the art
+    margin: 0;
     color: #fff;
     font-size: clamp(1.5rem, 4cqi, 2.5rem);
-    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 18px rgba(0, 0, 0, 0.35));
+
+    // The soft glow behind the title: a gradient that fades to nothing well
+    // inside its own box, so no browser can show it with an edge.
+    &::before {
+      content: '';
+      position: absolute;
+      inset: -1.5em -1em;
+      z-index: -1;
+      background: radial-gradient(closest-side, rgba(0, 0, 0, 0.22), rgba(0, 0, 0, 0.1) 55%, rgba(0, 0, 0, 0));
+      pointer-events: none;
+    }
+  }
+
+  // A tight shadow on the letters themselves; it stays within a few pixels.
+  .section-title-svg {
+    overflow: visible;
+    filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, 0.6));
   }
 
   // Phones: the art is short, so keep the title near its bottom edge.
