@@ -83,3 +83,16 @@ presets:
       webp: 80
       avif: 80
       jp2: 80
+
+  content-photo:
+    formats: [webp, original]
+    widths: [400, 800, 1200, 1600]
+    fallback_width: 800
+    attributes:
+      img: 'loading="lazy"'
+    size: 100vw
+    sizes:
+      wide: 800px
+    dimension_attributes: true
+    format_quality:
+      webp: 80

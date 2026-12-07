@@ -23,6 +23,10 @@ blocks:
       audio:
         url: assets/audio/jocelyn-gonzales-video.mp3
         transcript: assets/audio/jocelyn-gonzales-video.vtt
+  - photos:
+      - url: img/content/expanding-visual-horizons/the-pitt-podcast.jpg
+        alt: "A woman and a man sit in front of mics in a studio in front of a sign that says The Pitt Podcast"
+        caption: The Pitt Podcast
   - subhead: "We help partners build stronger brands across their entire digital presence, from social and newsletters to YouTube and beyond."
   - text: |
       PRX builds technology and produces bespoke content for partners, but we also are a trusted resource for independent and station producers in our portfolio who make their show tip to tail. This year, through a partnership with YouTube, five shows from across the PRX and Radiotopia portfolio — [_Ear Hustle_](https://www.earhustlesq.com/), [_Never Post_](https://www.neverpo.st/), [_Proxy with Yowei Shaw_](https://www.proxypodcast.com/), [_Sports in America with David Green_](https://whyy.org/programs/sports-in-america/), and [_But Why_](https://www.vermontpublic.org/podcast/but-why-a-podcast-for-curious-kids) from Vermont Public — explored how video-first creators think about making, promoting, and growing their work and translated it for audio-first producers. The cohort also tested new tools for YouTube, helping the platform better serve audio creators and developing PRX insights into video podcasting.
