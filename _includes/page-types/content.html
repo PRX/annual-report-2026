@@ -1,3 +1,14 @@
+{%- capture section_header -%}
+    <div class="content-header">
+      <h2 class="content-title">
+        {%- if content.title-svg -%}
+        {% include components/section-title.html svg=content.title-svg label=content.title %}
+        {%- else -%}
+        {{ content.title }}
+        {%- endif -%}
+      </h2>
+    </div>
+{%- endcapture -%}
 <section id="{{ content.link.anchor | default: content.slug }}" class="container content {{ content.color }}">
   {%- if content.header-image -%}
   <figure class="content-header-image">
@@ -11,6 +22,8 @@
     {%- else -%}
     {% picture section-header-image {{ content.header-image.url }} %}
     {%- endif -%}
+    {%- comment -%} The title sits on the art, but scrolls with the section (the art stays fixed). {%- endcomment -%}
+    {{ section_header }}
   </figure>
   {%- endif -%}
   <div class="content-wrapper">
@@ -18,15 +31,9 @@
     {%- if content.photos -%}
     {% include components/photos.html photos=content.photos %}
     {%- endif -%}
-    <div class="content-header">
-      <h2 class="content-title">
-        {%- if content.title-svg -%}
-        {% include components/section-title.html svg=content.title-svg label=content.title %}
-        {%- else -%}
-        {{ content.title }}
-        {%- endif -%}
-      </h2>
-    </div>
+    {%- unless content.header-image -%}
+    {{ section_header }}
+    {%- endunless -%}
     {%- if content.blocks -%}
     {%- for block in content.blocks -%}
       {%- if block.subhead -%}

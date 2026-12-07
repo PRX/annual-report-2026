@@ -13,6 +13,7 @@
 }
 
 .content-header-image {
+  position: relative; // holds the section title (see below)
   margin: -3rem -3rem 3rem;
   height: 90vh;
   clip-path: inset(0);
@@ -29,6 +30,33 @@
     max-width: none;
     height: 100lvh;
     object-fit: cover;
+  }
+}
+
+// Section title over the header art: white with a soft shadow, centered near
+// the bottom. It's positioned in the figure, so it scrolls up with the section
+// while the art itself stays fixed.
+.content-header-image .content-header {
+  position: absolute;
+  inset: auto 2rem 3rem;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  max-width: none;
+  margin: 0;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 18px rgba(0, 0, 0, 0.35));
+
+  .content-title {
+    min-width: 0;
+    max-width: 100%; // long titles shrink to fit instead of running off the art
+    margin: 0;
+    color: #fff;
+    font-size: clamp(1.5rem, 4cqi, 2.5rem);
+  }
+
+  // Phones: the art is short, so keep the title near its bottom edge.
+  @media (max-width: 767px) {
+    inset: auto 1rem 1rem;
   }
 }
 
