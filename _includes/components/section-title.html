@@ -1,4 +1,4 @@
-{%- capture svg_path %}svg/headers/{{ include.svg }}.svg{% endcapture -%}
+{%- capture svg_path %}svg/{{ include.dir | default: 'headers' }}/{{ include.svg }}.svg{% endcapture -%}
 {%- capture svg %}{% include {{ svg_path }} %}{% endcapture -%}
 {%- capture a11y %}<svg role="img" aria-label="{{ include.label | strip_html }}" {% endcapture -%}
 {{ svg | replace_first: '<svg ', a11y }}
