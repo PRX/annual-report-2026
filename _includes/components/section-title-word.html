@@ -1,0 +1,5 @@
+{%- assign file = include.word | replace: '&', 'ampersand' -%}
+{%- capture svg %}{% include svg/headers/single-words/{{ file }}.svg %}{% endcapture -%}
+{%- assign height = svg | split: 'viewBox="' | last | split: '"' | first | split: ' ' | last | divided_by: 20.0 | round: 3 -%}
+{%- capture attrs %}<svg class="section-title-word" style="height: {{ height }}em" aria-hidden="true" {% endcapture -%}
+{{- svg | strip | replace_first: '<svg ', attrs | replace: 'fill="black"', 'fill="currentColor"' -}}
