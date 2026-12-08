@@ -8,8 +8,15 @@
   @container (width > #{map-get($info-tile-grid-breakpoints, 'md')}) {
     display: flex;
     gap: 3rem;
-    align-items: start;
+    align-items: stretch; // Expenses as tall as Revenue, so their bottoms line up
     width: 100%;
+
+    // Expenses: the extra height goes to the rows of the two big tiles
+    // (Support for Creators, Content Production and Distribution), not the
+    // heading row or the Fundraising / Administrative row.
+    .financial-section + .financial-section {
+      grid-template-rows: auto repeat(3, 1fr) auto;
+    }
   }
 }
 

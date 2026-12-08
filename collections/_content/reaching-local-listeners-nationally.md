@@ -33,7 +33,7 @@ blocks:
   - photos:
       - url: img/content/reaching-local-listeners/carolyn-beeler-bangladesh-elections.jpg
         alt: "A man in a light jacket points into the distance while a woman wearing headphones holds out a microphone to record him, on a tree-lined path beside a canal and apartment buildings."
-        caption: The World
+        caption: Carolyn Beeler of The World
   - subhead: "Broadcast radio creates the possibility of unexpected moments."
   - text: |
       Our work to empower the future of public-interest media is possible because of our deep roots in public media values. Nothing quite exemplifies that commitment to human-centered stories like [_The World_](https://www.theworld.org/), which celebrated three decades on air this year. Over 30 years, the journalists behind the show have been “empathy trainers,” as one listener put it, intimately connecting audiences with joys and challenges of people around the globe.

@@ -29,9 +29,15 @@
   }
 }
 
+// As wide as the stats (up to 960px, with 2rem each side of the section; see
+// _stats.scss), reaching past the 800px text column on both sides. Never
+// narrower than the text column (on phones the stats are).
 .content-wrapper > .content-photo,
 .photo-carousel {
+  --photo-width: #{"max(100%, min(960px, 100cqi - 4rem))"};
+  width: var(--photo-width);
   margin-block: 2.5rem;
+  margin-inline: calc((100% - var(--photo-width)) / 2);
 }
 
 .photo-carousel--track {

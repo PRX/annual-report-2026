@@ -49,6 +49,8 @@
     </div>
       {%- elsif block.photos -%}
     {% include components/photos.html photos=block.photos %}
+      {%- elsif block.video -%}
+    <div class="content-video">{{ block.video }}</div>
       {%- endif -%}
     {%- endfor -%}
     {%- elsif content.content -%}
