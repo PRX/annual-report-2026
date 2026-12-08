@@ -11,7 +11,7 @@
   left: 0;
   width: 100%;
   z-index: 1000;
-  /*background-image: linear-gradient(180deg,rgba(0, 58, 87, 0.9) 80%, transparent 100%);*/
+  background-image: linear-gradient(180deg,rgba(247, 247, 247, 0.9) 20%, transparent 100%);
 
   > nav {
     display: flex;
@@ -32,29 +32,14 @@
   .label {
     display: block;
   }
-
-  .navbar-buttons .btn {
-    border: 1px solid $navy;
-  }
-
- /* @media (min-width: 768px) {
-    background: linear-gradient(180deg,rgba(0, 58, 87, 1) 0%, rgba(0, 58, 87, 0) 80%);
-  }*/
-
 }
 
 .prx-logo {
   margin-left: 0.25rem;
 }
 
-.btn-menu {
-  svg path {
-    stroke: $navy;
-  }
-}
-
 .nav-drawer {
-  background-color: $navy;
+  background-color: $surface;
   position: fixed;
   top: 0;
   left: 0;

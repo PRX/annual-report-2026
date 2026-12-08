@@ -4,11 +4,6 @@
     class="menu-link"
     role="menuitem"
   >
-    {%- comment -%}
-      Menu labels use the site font. To bring back the hand-drawn titles, render
-      {% include components/section-title.html svg=include.svg dir="menu" label=include.label %}
-      when include.svg is set.
-    {%- endcomment %}
     <span>{{ include.label }}</span>
   </a>
 </li>

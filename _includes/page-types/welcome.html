@@ -2,7 +2,7 @@
   <div class="welcome-header">
     <h2 class="welcome-title">
       {%- if welcome.title-svg -%}
-      {% include components/section-title.html svg=welcome.title-svg label=welcome.title %}
+      {% include components/section-title.html svg=welcome.title-svg words=welcome.title-words label=welcome.title %}
       {%- else -%}
       {{ welcome.title }}
       {%- endif -%}

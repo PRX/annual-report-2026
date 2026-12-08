@@ -13,10 +13,37 @@
 }
 
 .content-header-image {
-  position: relative; // holds the section title (see below)
-  margin: -3rem -3rem 3rem;
-  height: 90vh;
+  --aspect-ratio: calc( 4000 / 2253 );
+  --gradient-top: min(100cqw / var(--aspect-ratio), 100dvh); /* Controls where dots start. Should be bottom of image. */
+  --dot-size: 8px;
+  --grid-size: 32px; /* Controls dot spacing */
+
+  container-type: inline-size;
+  container-name: header-image;
+  margin: -3rem -3rem 3rem; // for link jumping
+  aspect-ratio: var(--aspect-ratio);
   clip-path: inset(0);
+  background-color: $cyan;
+
+  
+  &::after {
+
+    content: "";
+    position: fixed;
+    inset: -1px;
+    left: var(--nav-expanded);
+    
+    background-image: linear-gradient(to bottom, #777 var(--gradient-top), #ccc),
+      radial-gradient(circle, #fff, transparent var(--dot-size)),
+      radial-gradient(circle, #fff, transparent var(--dot-size)),
+      linear-gradient(#888 0 0);
+    background-size: cover, var(--grid-size) var(--grid-size), var(--grid-size) var(--grid-size);
+    background-position: 0 0, 0 0, calc(var(--grid-size) / 2) calc(var(--grid-size) / 2);
+
+    background-blend-mode: multiply, normal, normal, normal;
+    mix-blend-mode: screen;
+    filter: contrast(20);
+  }
 
   picture {
     display: contents;
@@ -29,7 +56,8 @@
     width: calc(100% - var(--nav-expanded));
     max-width: none;
     height: 100lvh;
-    object-fit: cover;
+    object-fit: contain;
+    object-position: top;
   }
 }
 
@@ -80,20 +108,7 @@
   .content-header-image > picture img {
     animation: content-header-image-fade ease-in both;
     animation-timeline: --header-image;
-    animation-range: entry 0% contain 10%;
-  }
-}
-
-@media (max-width: 767px) {
-  .content-header-image {
-    height: auto;
-    aspect-ratio: 4000 / 2253;
-
-    img {
-      top: 72px;
-      height: auto;
-      aspect-ratio: 4000 / 2253;
-    }
+    animation-range: exit -90% exit 0%;
   }
 }
 
@@ -310,4 +325,7 @@ prx-audio-quote {
 // The intro's "2026 at PRX" title, larger than the other section titles.
 #intro h2 {
   font-size: clamp(2.25rem, 6vw, 3.25rem);
+// Embedded video (a `video` block, or a content-video div in a section's text).
+.content-video {
+  margin-block: 2rem 3rem;
 }

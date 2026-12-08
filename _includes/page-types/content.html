@@ -34,6 +34,15 @@
     {%- unless content.header-image -%}
     {{ section_header }}
     {%- endunless -%}
+    <div class="content-header">
+      <h2 class="content-title">
+        {%- if content.title-svg -%}
+        {% include components/section-title.html svg=content.title-svg words=content.title-words label=content.title %}
+        {%- else -%}
+        {{ content.title }}
+        {%- endif -%}
+      </h2>
+    </div>
     {%- if content.blocks -%}
     {%- for block in content.blocks -%}
       {%- if block.subhead -%}
@@ -56,6 +65,8 @@
     </div>
       {%- elsif block.photos -%}
     {% include components/photos.html photos=block.photos %}
+      {%- elsif block.video -%}
+    <div class="content-video">{{ block.video }}</div>
       {%- endif -%}
     {%- endfor -%}
     {%- elsif content.content -%}

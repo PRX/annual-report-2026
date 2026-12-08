@@ -19,7 +19,7 @@
   display: flex;
   align-items: center;
   column-gap: 0.5rem;
-  padding: 0.75rem 1rem;
+  padding: 0.5rem 1rem;
   font-weight: bold;
   background: transparent;
   border-radius: 0 20px 20px 0;
@@ -36,10 +36,4 @@
     background: linear-gradient(to right, $navy, $blue);
     color: $white;
   }
-}
-
-.menu-title-svg {
-  display: block;
-  max-width: 100%;
-  height: auto;
 }

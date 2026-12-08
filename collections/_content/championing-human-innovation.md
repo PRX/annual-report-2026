@@ -2,6 +2,7 @@
 content-type: "content"
 title: "Championing Human Innovation"
 title-svg: "03-Championing-human-innovation"
+title-words: "championing human innovation"
 link:
   anchor: "championing-human-innovation"
   label: "Championing Human Innovation"
@@ -33,7 +34,7 @@ blocks:
   - photos:
       - url: img/content/championing-human-innovation/avery.jpg
         alt: "A woman in a brown coat laughs as she and a man in a colorful patchwork vest hold small red objects in their hands at a crowded gathering."
-        caption: Articles of Interest 
+        caption: Avery Trufelman at On Air Fest 
   - subhead: "Content can now be made with a few clicks. Quality demands human expertise."
   - text: |
       PRX carries this sensibility of advancing human-centered media in the public interest across our work, whether it’s with a one-person production team or organizations guiding national discourse. Ahead of America’s 250th anniversary, PRX Productions worked with the National Constitution Center to create [_Pursuit: A Founders' Guide to Happiness_](https://constitutioncenter.org/news-debate/podcasts/pursuit-the-founders-guide-to-happiness). The series explored what the founders really meant by "the pursuit of happiness,” and featured iconic documentarian Ken Burns, leading scholars, and talented actors bringing historical figures like George Washington and Phillis Wheatley to life.
