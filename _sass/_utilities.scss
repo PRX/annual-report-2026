@@ -22,7 +22,8 @@ h2 {
   margin-bottom: 1.5rem;
 }
 
-h2:has(.section-title-svg) {
+h2:has(.section-title-svg),
+h2:has(.section-title-words) {
   margin-top: 0;
 }
 
@@ -32,6 +33,12 @@ h2:has(.section-title-svg) {
   width: auto;
   max-width: 100%;
   height: 1em;
+}
+
+.section-title-word {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
 }
 
 p {
