@@ -32,6 +32,10 @@ blocks:
       audio:
         url: assets/audio/john-offord-summit.mp3
         transcript: assets/audio/john-offord-summit.vtt
+  - photos:
+      - url: img/content/renewing-public-media-promise/podcast-creator-summit-050226-245.jpg
+        alt: "Participants with laptops talk around a table in a workshop room, with an Apple Podcasts sign in the background."
+        caption: UK Podcast Summit
   - subhead: "PRX is committed to building a more open future."
   - text: |
       Public-interest media creates spaces where people engage with democracy more thoughtfully, with deeper understanding and a stronger sense of connection to one another. At a moment of profound political and global change, that work has never been more important. Evocative, engaging, empathetic content helps people make sense of the world around them and the systems that shape their daily lives. PRX recognizes our responsibility to help make the public media system in the United States sustainable and future oriented. It is an invigorating mission, and one PRX is uniquely positioned to take on.

@@ -274,3 +274,8 @@ prx-audio-quote {
     filter: saturate(100%);
   }
 }
+
+// Embedded video (a `video` block, or a content-video div in a section's text).
+.content-video {
+  margin-block: 2rem 3rem;
+}
