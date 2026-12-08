@@ -4,7 +4,7 @@ title: "Reaching Local Listeners Nationally"
 title-svg: "06-Reaching-local-listeners-nationally"
 link:
   anchor: "reaching-local-listeners"
-  label: "Reaching Local Listeners"
+  label: "Reaching Local Listeners Nationally"
 color: "teal"
 menu-group: "1"
 header-image:
@@ -41,14 +41,14 @@ blocks:
       text: "<p>You have brought me a wonderful gift, and your show is a window to the wonderful wider world. <i>The World</i> is a fountain for optimism that our humanity is a source of endless possibilities.</p>"
       citation: "Neil C., Listener in Salt Lake City"
   - text: |
-      This year, we began distributing three new shows to audiences nationwide: [_Click Here_](https://therecord.media/podcast), [_Health Wanted_](https://www.wabe.org/podcasts/healthwanted/) and [_Sports in America_](https://whyy.org/programs/sports-in-america/). With breakout growth in carriage of [_The Sam Sanders Show_](https://www.kcrw.com/entertainment-and-arts/the-sam-sanders-show), [_No Small Endeavor_](https://www.nosmallendeavor.com/), [_Embodied_](https://www.wunc.org/show/embodied), [_Left, Right and Center_](https://www.kcrw.com/shows/left-right-center/latest), and [_Sports in America_](https://whyy.org/programs/sports-in-america/) — and steady listenership across our entire portfolio — PRX programming reached more than 5.4 million listeners weekly across 840 stations, reach that goes even farther with repeater signals. When audiences find PRX programming on the radio — like [_This American Life_](https://www.thisamericanlife.org/), [_The Moth_](https://www.themoth.org/), and [_Living On Earth_](https://www.loe.org/) — most keep listening instead of flipping the dial. Our exceptional programming makes for exceptional listener dedication that far outpaces commercial radio, and our shows are some of the fastest growing in public media.
+      This year, we began distributing three new shows to audiences nationwide: [_Click Here_](https://therecord.media/podcast), [_Health Wanted_](https://www.wabe.org/podcasts/healthwanted/), and [_Sports in America_](https://whyy.org/programs/sports-in-america/). With breakout growth in carriage of [_The Sam Sanders Show_](https://www.kcrw.com/entertainment-and-arts/the-sam-sanders-show), [_No Small Endeavor_](https://www.nosmallendeavor.com/), [_Embodied_](https://www.wunc.org/show/embodied), [_Left, Right and Center_](https://www.kcrw.com/shows/left-right-center/latest), and [_Sports in America_](https://whyy.org/programs/sports-in-america/) — and steady listenership across our entire portfolio — PRX programming reached more than 5.4 million listeners weekly across 840 stations, reach that goes even farther with repeater signals. When audiences find PRX programming on the radio — like [_This American Life_](https://www.thisamericanlife.org/), [_The Moth_](https://www.themoth.org/), and [_Living On Earth_](https://www.loe.org/) — most keep listening instead of flipping the dial. Our exceptional programming makes for exceptional listener dedication that far outpaces commercial radio, and our shows are some of the fastest growing in public media.
   - quote:
-      text: "<p>Radio is still a very accessible medium that you can encounter throughout your day, in different ways. It leads to unexpected moments. And radio emanates from real community institutions. Stations are actually out there on the ground providing a service to their neighbors — giving them more information, insight, and access to things that are happening in their backyard that are happening in their state, that are happening in their country. Bringing people together for all types of events, whether it's music, or to talk about a big, weighty topic. When I talked about taking a step back from our work and looking at the impact, it's also taking a step forward and looking at the day-to-day lives. Just looking on the ground level and seeing, like, wow, people are engaging with this station, this is impactful.</p>"
+      text: "<p>Radio emanates from real community institutions. Stations are actually out there on the ground providing a service to their neighbors — giving them more information, insight, and access to things that are happening in their backyard that are happening in their state, that are happening in their country. Bringing people together for all types of events, whether it's music, or to talk about a big, weighty topic. There is so much that stations do on a daily basis that makes this work meaningful.</p>"
       citation: "Sean Nesbitt, Senior Director of Public Media Strategy"
       image: img/staff/sean.webp
       audio:
-        url: assets/audio/sean-nesbitt-radio-community-impact.mp3
-        transcript: assets/audio/sean-nesbitt-radio-community-impact.vtt
+        url: assets/audio/Sean-communityv2a.mp3
+        transcript: assets/audio/Sean-communityv2.vtt
 stats:
   file: stats-reaching-local-listeners-nationally
 ---

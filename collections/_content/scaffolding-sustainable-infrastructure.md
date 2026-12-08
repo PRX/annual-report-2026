@@ -4,7 +4,7 @@ title: "Scaffolding Sustainable Infrastructure"
 title-svg: "05-Scaffolding-sustainable-infrastructure"
 link:
   anchor: "sustainable-infrastructure"
-  label: "Sustainable Infrastructure"
+  label: "Scaffolding Sustainable Infrastructure"
 color: "orange"
 menu-group: "1"
 header-image:
@@ -22,7 +22,7 @@ blocks:
         url: assets/audio/chad-lampe-more-choice.mp3
         transcript: assets/audio/chad-lampe-more-choice.vtt
   - text: |
-      PRX kept many services free for more than 347 stations with financial support through [Public Media Infrastructure](https://publicmedia.tech/). PMI is a nonprofit founded by five leading public media organizations, including PRX, coordinating services across the sector in the wake of federal defunding and the closure of the Corporation for Public Broadcasting. Investment from PMI is supporting our tech team’s work to build a brand-safe, vetted ad marketplace. This allows for a network effect, helping station producers generate additional revenue on their podcast content, while protecting listeners who will never have their private data compromised for ad sales. In January, [PRX acquired Soundrise](https://medium.com/prxofficial/prx-expands-podcast-sponsorship-capabilities-with-strategic-acquisition-of-soundrise-36357693143e), expanding our sponsorship sales capabilities and bringing additional expertise in connecting mission-driven audio with values-aligned advertisers. Soundrise has since been fully integrated into PRX as PRX Sales, creating a unified sales operation across our podcast, broadcast, and digital portfolio.
+      PRX kept many services free for at least 347 stations with financial support through [Public Media Infrastructure](https://publicmedia.tech/). PMI is a nonprofit founded by five leading public media organizations, including PRX, coordinating services across the sector in the wake of federal defunding and the closure of the Corporation for Public Broadcasting. Investment from PMI also supports our tech team’s work to build a brand-safe, vetted ad marketplace. This will allow for a network effect, helping station producers generate additional revenue on their podcast content, while protecting listeners who will never have their private data compromised for ad sales. In January, [PRX acquired Soundrise](https://medium.com/prxofficial/prx-expands-podcast-sponsorship-capabilities-with-strategic-acquisition-of-soundrise-36357693143e), expanding our sponsorship sales capabilities and bringing additional expertise in connecting mission-driven audio with values-aligned advertisers. Soundrise has since been fully integrated into PRX as PRX Sales, creating a unified sales operation across our podcast, broadcast, and digital portfolio.
   - photos:
       - url: /img/content/Sceneonradio.JPG
         alt: "Two people seated at a desk with microphones and a laptop on a stage, beneath a large screen showing the Scene on Radio title The News and Tribeca Festival 2026 laurels."
@@ -33,7 +33,7 @@ blocks:
   - quote:
       text: "<p>The advantage to being a nonprofit tech company in a world where for-profit tech company roadmaps are driven by revenue projections and profit motives — PRX gets to stand in contrast and put our users first, especially public media stations, and we get to build our roadmap around their needs to thrive in digital spaces.</p>"
       citation: "Brandon Hundt, Director of Technical Product Management"
-      image: img/staff/brandon-tech.webp
+      image: /img/staff/brandon.png
       audio:
         url: assets/audio/brandon-2.mp3
         transcript: assets/audio/brandon-tech.vtt
@@ -44,8 +44,8 @@ blocks:
       citation: "Sean Nesbitt, Senior Director of Public Media Strategy"
       image: img/staff/sean.webp
       audio:
-        url: assets/audio/sean-nesbitt-people-first.mp3
-        transcript: assets/audio/sean-nesbitt-people-first.vtt
+        url: assets/audio/Sean-peoplev2.mp3
+        transcript: assets/audio/Sean-peoplev2.vtt
 stats:
   file: stats-scaffolding-sustainable-infrastructure
 ---

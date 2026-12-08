@@ -1,7 +1,7 @@
 [
   {
     "heading": "6",
-    "description": "PRX shows <a href=\"https://tribecafilm.com/press-center/press-releases/tribeca-festival-2026-announces-television-and-podcast-lineup\">featured at Tribeca Festival</a>: Song Exploder, Articles of Interest, Ear Hustle, Proxy, Scene on Radio, and Snap Judgment.",
+    "description": "<a href=\"https://tribecafilm.com/press-center/press-releases/tribeca-festival-2026-announces-television-and-podcast-lineup\">PRX shows featured at Tribeca Festival</a>: <em>Song Exploder</em>, <em>Articles of Interest</em>, <em>Ear Hustle</em>, <em>Proxy</em>, <em>Scene on Radio</em>, and <em>Snap Judgment</em>",
     "type": "this-year",
     "color": "orange",
     "positions": [
@@ -30,7 +30,7 @@
     ]
   },
   {
-    "heading": "39.5 million",
+    "heading": "39.5M",
     "description": "downloads across the Radiotopia network",
     "type": "this-year",
     "color": "yellow",

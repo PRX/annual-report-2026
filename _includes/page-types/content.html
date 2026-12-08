@@ -27,6 +27,14 @@
         {%- endif -%}
       </h2>
     </div>
+    {%- comment -%} A section with blocks can also have text below its front matter: it shows first, under the title. {%- endcomment -%}
+    {%- if content.blocks and content.content != blank -%}
+    <div class="content-main">
+      <div class="content-content">
+        {{ content.content }}
+      </div>
+    </div>
+    {%- endif -%}
     {%- if content.blocks -%}
     {%- for block in content.blocks -%}
       {%- if block.subhead -%}

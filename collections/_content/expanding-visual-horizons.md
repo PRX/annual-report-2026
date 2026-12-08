@@ -13,7 +13,7 @@ header-image:
 blocks:
   - subhead: "PRX is rooted in audio-first storytelling, but we are building expertise that meets audiences where they are."
   - text: |
-      As new audiences gravitate toward watching video podcasting, PRX developed our technical capabilities to match the next frontier in digital media. Over the past year, we’ve been building video capacity into [Dovetail](https://dovetail.prx.org/), our podcast publishing and monetization platform. Producers will be able to upload a video file and automatically create both the streaming video (HLS) version and an MP3 audio track for audio-only listeners. This means listeners on platforms with HLS capability, like Apple Podcasts, will be able to seamlessly switch between audio and video versions of podcast episodes.
+      As new audiences gravitate toward watching video podcasting, PRX developed our technical capabilities to match the next frontier in digital media. Over the past year, we’ve been building video capacity into [Dovetail](https://dovetail.prx.org/), our podcast publishing and monetization platform. Producers will be able to upload a video file and automatically create both the streaming video (HLS) version and an MP3 track for audio-only listeners. This means audiences on platforms with HLS capability, like Apple Podcasts, will be able to seamlessly switch between audio and video versions of podcast episodes.
 
       PRX Productions made a full leap into studio-recorded video podcasts through our partnership with HBO on the [official companion podcast for _The Pitt_](https://medium.com/prxofficial/prx-partners-with-hbo-max-to-produce-the-pitt-podcast-c8872d21ec1c), the award-winning medical drama starring Noah Wyle. Hosted by medical journalist and pediatrician Dr. Alok Patel and culture critic Hunter Harris, the podcast pairs a rewatch format with a public interest angle to explore realities behind the show’s storylines. We leaned into our expertise as creative professionals to create video worthy of the audience’s attention — multiple cameras, location shoots, B-roll, and behind-the-scenes footage that has the same visual quality as our high audio standards.
   - quote:
@@ -38,7 +38,7 @@ blocks:
         url: assets/audio/stephanie-kuo-ecosystem-growth.mp3
         transcript: assets/audio/stephanie-kuo-ecosystem-growth.vtt
   - text: |
-      The knowledge we build around video podcasting is shared across our entire portfolio with a goal of demystifying the platforms, keeping up with shifting culture, and building the confidence to stretch into new opportunities. When we explore video as the next frontier for growth, we can show producers what success looks like, what performs, and how the backend works. Our goal is to ensure audio-first creators feel competitive in an ecosystem that is increasingly prioritizing video.
+      The knowledge we build around video podcasting is shared across our entire portfolio with a goal of demystifying the platforms, keeping up with shifting culture, and building the confidence to stretch into new opportunities. When we explore video as the next frontier for growth, we can show producers what success looks like, what performs well, and how the backend works. Our goal is to ensure audio-first producers feel competitive in an ecosystem that is increasingly prioritizing video.
 stats:
   file: stats-expanding-visual-horizons
 ---
