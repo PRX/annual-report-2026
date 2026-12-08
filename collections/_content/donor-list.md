@@ -1,10 +1,10 @@
 ---
-title: "Donor Acknowledgements"
-title-svg: "16-Donor-acknowledgements"
-title-words: "donor acknowledgements"
+title: "Donor Acknowledgments"
+title-svg: "16-Donor-acknowledgments"
+title-words: "donor acknowledgments"
 link:
-  anchor: "donor-acknowledgements"
-  label: "Donor Acknowledgements"
+  anchor: "donor-acknowledgments"
+  label: "Donor Acknowledgments"
 menu-group: "2"
 donor-list: true
 ---
