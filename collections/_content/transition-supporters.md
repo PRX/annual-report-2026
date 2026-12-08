@@ -2,6 +2,7 @@
 content-type: "content"
 title: "Supporters"
 title-svg: "09-Supporters"
+title-words: "supporters"
 color: "teal"
 photos:
   - url: img/content/awards-press/ear-hustle-town-hall-seattle-13.jpg
