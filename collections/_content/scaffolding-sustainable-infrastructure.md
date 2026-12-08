@@ -23,12 +23,10 @@ blocks:
         transcript: assets/audio/chad-lampe-more-choice.vtt
   - text: |
       PRX kept many services free for more than 347 stations with financial support through [Public Media Infrastructure](https://publicmedia.tech/). PMI is a nonprofit founded by five leading public media organizations, including PRX, coordinating services across the sector in the wake of federal defunding and the closure of the Corporation for Public Broadcasting. Investment from PMI is supporting our tech team’s work to build a brand-safe, vetted ad marketplace. This allows for a network effect, helping station producers generate additional revenue on their podcast content, while protecting listeners who will never have their private data compromised for ad sales. In January, [PRX acquired Soundrise](https://medium.com/prxofficial/prx-expands-podcast-sponsorship-capabilities-with-strategic-acquisition-of-soundrise-36357693143e), expanding our sponsorship sales capabilities and bringing additional expertise in connecting mission-driven audio with values-aligned advertisers. Soundrise has since been fully integrated into PRX as PRX Sales, creating a unified sales operation across our podcast, broadcast, and digital portfolio.
-  # Photo space: uncomment and list one photo, or several for a carousel.
-  # Paths are under assets/ (e.g. put files in assets/img/content/).
-  # - photos:
-  #     - url: img/content/example-photo.jpg
-  #       alt: "Describe the photo"
-  #       caption: "Optional caption"
+  - photos:
+      - url: img/content/Sceneonradio.JPG
+        alt: "Two people seated at a desk with microphones and a laptop on a stage, beneath a large screen showing the Scene on Radio title The News and Tribeca Festival 2026 laurels."
+        caption: Chenjerai Kumanyika and John Biewen of the Scene on Radio at RESONATE podcast festival
   - subhead: "We are innovating to build infrastructure that serves all of public media, not just PRX."
   - text: |
       Growing an audience is just as important as monetizing one. This year, PRX launched [Dovetail Spots](https://medium.com/prxofficial/prx-announces-dovetail-spots-enabling-trades-of-promotional-messages-among-shows-ed43f61502b7), which lets shows trade promotional messages with one another. A locally produced podcast can now reach listeners nationwide by swapping promos with like-minded shows, without a large marketing budget. PRX has the capacity to build this type of technology that stations could not easily develop on their own because of investments from individual donors and foundations alike.
