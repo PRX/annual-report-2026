@@ -1,4 +1,18 @@
+{%- if include.words -%}
+<span class="section-title-words" role="img" aria-label="{{ include.label | strip_html }}">
+  {%- assign words = include.words | split: ' ' -%}
+  {%- for word in words -%}
+    {%- if word == '/' -%}
+      <br>
+    {%- else -%}
+      {%- include components/section-title-word.html word=word -%}
+      {%- unless forloop.last -%}{{ ' ' }}{%- endunless -%}
+    {%- endif -%}
+  {%- endfor -%}
+</span>
+{%- else -%}
 {%- capture svg_path %}svg/{{ include.dir | default: 'headers' }}/{{ include.svg }}.svg{% endcapture -%}
 {%- capture svg %}{% include {{ svg_path }} %}{% endcapture -%}
 {%- capture a11y %}<svg role="img" aria-label="{{ include.label | strip_html }}" {% endcapture -%}
 {{ svg | replace_first: '<svg ', a11y }}
+{%- endif -%}

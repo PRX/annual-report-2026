@@ -14,10 +14,14 @@
   </figure>
   {%- endif -%}
   <div class="content-wrapper">
+    {%- comment -%} Photos listed in a section's front matter (not in blocks) go above its title. {%- endcomment -%}
+    {%- if content.photos -%}
+    {% include components/photos.html photos=content.photos %}
+    {%- endif -%}
     <div class="content-header">
       <h2 class="content-title">
         {%- if content.title-svg -%}
-        {% include components/section-title.html svg=content.title-svg label=content.title %}
+        {% include components/section-title.html svg=content.title-svg words=content.title-words label=content.title %}
         {%- else -%}
         {{ content.title }}
         {%- endif -%}
@@ -43,6 +47,10 @@
         audio=block.quote.audio
       %}
     </div>
+      {%- elsif block.photos -%}
+    {% include components/photos.html photos=block.photos %}
+      {%- elsif block.video -%}
+    <div class="content-video">{{ block.video }}</div>
       {%- endif -%}
     {%- endfor -%}
     {%- elsif content.content -%}
