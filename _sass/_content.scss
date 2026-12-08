@@ -20,7 +20,7 @@
 
   container-type: inline-size;
   container-name: header-image;
-  margin: -3rem -3rem 3rem; // for link jumping
+  margin: -3rem -3rem 0; // for link jumping
   aspect-ratio: var(--aspect-ratio);
   clip-path: inset(0);
   background-color: $cyan;
@@ -93,7 +93,40 @@
 }
 
 .content-title {
+  position: relative;
+  isolation: isolate;
+  width: fit-content;
+
+  margin-block-start: -0.5rem;
+
+  margin-inline: auto;
   text-align: center;
+
+  line-height: 1;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: -0.5rem -1.5rem;
+    z-index: -1;
+
+    --bg-image-width: 466px;
+    --bg-image-height: 369px;
+    --bg-image-scale: 0.33333;
+    background-color: #fbfeeb;
+    background-image: url("/assets/img/backgrounds/bg_repeater.png");
+    background-size: calc(var(--bg-image-width) * var(--bg-image-scale)) calc(var(--bg-image-height) * var(--bg-image-scale));
+
+    border-radius: 1rem;
+    
+    transform: skewX(12deg);
+
+    box-shadow: $navy 0 0 0 1px, $blue 0 0 0 6px, $navy 0 0 0 7px;
+
+    section:nth-of-type(even) & {
+      transform: skewX(-12deg);
+    }
+  }
 }
 
 .content-content p {
