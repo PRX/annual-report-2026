@@ -102,42 +102,30 @@
 
 .content-header {
   max-width: 800px;
-  margin-bottom: 2rem;
+
+  .content-header-image + * & {
+    height: 0px;
+  }
 }
 
 .content-title {
-  position: relative;
-  isolation: isolate;
   width: fit-content;
 
-  margin-block-start: -0.5rem;
-
   margin-inline: auto;
+  padding-block: 1.5rem;
   text-align: center;
 
   line-height: 1;
 
-  &::before {
-    content: "";
-    position: absolute;
-    inset: -0.5rem -1.5rem;
-    z-index: -1;
+  .content-header-image + * & {
+    margin-block: 0;
 
-    --bg-image-width: 466px;
-    --bg-image-height: 369px;
-    --bg-image-scale: 0.33333;
-    background-color: #fbfeeb;
-    background-image: url("/assets/img/backgrounds/bg_repeater.png");
-    background-size: calc(var(--bg-image-width) * var(--bg-image-scale)) calc(var(--bg-image-height) * var(--bg-image-scale));
+    color: $white;
 
-    border-radius: 1rem;
-    
-    transform: skewX(12deg);
+    translate: 0px -100%;
 
-    box-shadow: $navy 0 0 0 1px, $blue 0 0 0 6px, $navy 0 0 0 7px;
-
-    section:nth-of-type(even) & {
-      transform: skewX(-12deg);
+    svg {
+      filter: drop-shadow(-2px 0 1px $orange) drop-shadow(2px 0 1px $teal) drop-shadow(0 0 4px $navy);
     }
   }
 }
