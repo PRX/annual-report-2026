@@ -124,10 +124,8 @@
 
     translate: 0px -100%;
 
-    filter: url(#dot-matrix-shadow);
-
     svg {
-      filter: drop-shadow(-2px 0 1px $red) drop-shadow(2px 0 1px $cyan) drop-shadow(0 0 3px $navy);
+      filter: drop-shadow(-2px 0 1px $orange) drop-shadow(2px 0 1px $teal) drop-shadow(0 0 4px $navy);
     }
   }
 }
