@@ -13,7 +13,7 @@
 }
 
 .content-header-image {
-  --aspect-ratio: calc( 4000 / 2253 );
+  --aspect-ratio: calc( 3688 / 2328 );
   --gradient-top: min(100cqw / var(--aspect-ratio), 100dvh); /* Controls where dots start. Should be bottom of image. */
   --dot-size: 8px;
   --grid-size: 32px; /* Controls dot spacing */
@@ -25,7 +25,10 @@
   clip-path: inset(0);
   background-color: $cyan;
 
-  
+  @media (min-width: 768px) {
+    --aspect-ratio: calc( 4000 / 2328 );
+  }
+
   &::after {
 
     content: "";
@@ -51,13 +54,20 @@
 
   img {
     position: fixed;
-    top: 0;
-    left: var(--nav-expanded);
-    width: calc(100% - var(--nav-expanded));
+    top: 75px; // account for header
+    left: -4%;
+    width: 108%;
     max-width: none;
-    height: 100lvh;
+    height: auto;
     object-fit: contain;
-    object-position: top;
+    object-position: bottom;
+
+    @media (min-width: 768px) {
+      left: var(--nav-expanded);
+      width: calc(100% - var(--nav-expanded));
+      height: 100lvh;
+      object-position: top;
+    }
   }
 }
 
