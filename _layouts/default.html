@@ -46,7 +46,6 @@
     {% include app/footer.html %}
   </div>
 
-  <!-- 1. Define the hidden filter once on your page -->
   <svg width="0" height="0" style="position: absolute;">
     <defs>
       <filter id="dot-matrix-shadow" x="-20%" y="-20%" width="150%" height="150%">
@@ -60,7 +59,7 @@
         <!-- Repeat the dot across the filter region -->
         <feTile in="dot-tile" result="dot-grid" />
 
-        <!-- NEW: Expand the shadow silhouette by 6px in all directions -->
+        <!-- Expand the shadow silhouette by 6px in all directions -->
         <feMorphology in="SourceAlpha" operator="dilate" radius="2" result="expanded-alpha" />
 
         <!-- Offset the SVG's alpha channel to act as the shadow mask -->
