@@ -17,7 +17,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 h2 {
-  font-size: 1.75rem;
+  font-size: clamp(1.75rem, 3.4vw, 3rem);
   font-weight: 900;
   margin-bottom: 1.5rem;
 }
@@ -32,7 +32,10 @@ h2 {
 
 .section-title-words {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   column-gap: 0.6666ch;
+  row-gap: 0.25em;
 }
 
 .section-title-word {
