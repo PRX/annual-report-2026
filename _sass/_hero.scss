@@ -3,11 +3,12 @@
 }
 
 .hero-image {
-  --aspect-ratio: 2000 / 1126;
+  --aspect-ratio: calc(2000 / 1126);
+  --image-height: calc(((100dvw - var(--nav-expanded)) / var(--aspect-ratio)) + 72px);
 
   container-type: inline-size;
   container-name: hero-image;
-  aspect-ratio: var(--aspect-ratio);
+  height: var(--image-height);
   clip-path: inset(0);
   margin: -3rem -3rem 0;
   background-color: $cyan;
@@ -22,8 +23,8 @@
     left: var(--nav-expanded);
     width: calc(100% - var(--nav-expanded));
     max-width: none;
-    height: 100lvh;
+    height: var(--image-height);
     object-fit: contain;
-    object-position: top;
+    object-position: bottom;
   }
 }
