@@ -55,9 +55,13 @@
     left: var(--nav-expanded);
     width: calc(100% - var(--nav-expanded));
     max-width: none;
-    height: 100lvh;
+    aspect-ratio: var(--aspect-ratio);
     object-fit: contain;
-    object-position: top;
+  }
+
+
+  @media (max-width: 768px) {
+    --aspect-ratio: 1;
   }
 }
 
