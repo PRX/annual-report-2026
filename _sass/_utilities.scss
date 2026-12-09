@@ -30,6 +30,11 @@ h2 {
   height: 1em;
 }
 
+.section-title-words {
+  display: flex;
+  column-gap: 0.6666ch;
+}
+
 .section-title-word {
   display: inline-block;
   width: auto;
