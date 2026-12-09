@@ -2,6 +2,7 @@
 content-type: "content"
 title: "Supporters"
 title-svg: "09-Supporters"
+title-words: "supporters"
 link:
   anchor: "supporters"
   label: "Supporters"

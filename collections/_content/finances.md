@@ -1,6 +1,7 @@
 ---
 title: "Finances"
 title-svg: "10-Financials"
+title-words: "financials"
 link:
   anchor: "finances"
   label: "Financials"

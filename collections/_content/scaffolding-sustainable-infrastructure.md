@@ -2,6 +2,7 @@
 content-type: "content"
 title: "Scaffolding Sustainable Infrastructure"
 title-svg: "05-Scaffolding-sustainable-infrastructure"
+title-words: "scaffolding sustainable infrastructure"
 link:
   anchor: "sustainable-infrastructure"
   label: "Scaffolding Sustainable Infrastructure"
