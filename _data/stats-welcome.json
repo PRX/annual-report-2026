@@ -1,7 +1,22 @@
 [
   {
-    "heading": "6.3B",
-    "description": "downloads served by PRX's Dovetail platform",
+    "heading": "10,000",
+    "description": "individual donors championed PRX this year, supporting our mission to strengthen public media.",
+    "type": "this-year",
+    "color": "yellow",
+    "positions": [
+      {
+        "value": "auto / 1 / span 3 / -1"
+      },
+      {
+        "breakpoint": "sm",
+        "value": "2 / 1 / span 1 / -1"
+      }
+    ]
+  },
+  {
+    "heading": "$200M",
+    "description": "into the hands of independent producers and nonprofit media since PRX’s founding.",
     "type": "this-year",
     "color": "orange",
     "positions": [
@@ -15,8 +30,8 @@
     ]
   },
   {
-    "heading": "$200M",
-    "description": "into the hands of independent creators and nonprofit media organizations since PRX founding",
+    "heading": "6.3B",
+    "description": "downloads have been served since PRX launched Dovetail.",
     "type": "this-year",
     "color": "cyan",
     "positions": [

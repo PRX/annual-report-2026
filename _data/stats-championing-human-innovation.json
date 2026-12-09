@@ -1,7 +1,7 @@
 [
   {
-    "heading": "TK",
-    "description": "PRX Productions projects",
+    "heading": "243",
+    "description": "episodes produced by PRX Productions",
     "type": "this-year",
     "color": "orange",
     "positions": [
@@ -16,7 +16,7 @@
   },
   {
     "heading": "208M",
-    "description": "downloads across PRX's Dovetail portfolio",
+    "description": "downloads across PRX’s portfolio of podcasts",
     "type": "this-year",
     "color": "cyan",
     "positions": [
@@ -28,20 +28,6 @@
         "value": "1 / 1 / span 1 / span 6"
       }
     ]
-  },
-  {
-    "heading": "TK",
-    "description": "downloads",
-    "type": "this-year",
-    "color": "yellow",
-    "positions": [
-      {
-        "value": "auto / 1 / span 2 / -1"
-      },
-      {
-        "breakpoint": "sm",
-        "value": "auto / 1 / span 1 / -1"
-      }
-    ]
   }
+
 ]
