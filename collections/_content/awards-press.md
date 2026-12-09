@@ -10,6 +10,6 @@ awards: true
 photos:
   - url: img/content/AlLetson.jpg
     alt: "Al Letson speaks into a microphone at a wooden podium, gesturing with both hands, in front of a dark green stage curtain."
-    caption: Al Letson of Reveal
+    caption: "Al Letson of <i>Reveal</i>"
 ---
-<p class="text-center">PRX’s thought leadership and programming was highlighted in press that praised our work, awards that hailed our content, and appearances that celebrated the people behind the productions.</p>
+<p class="text-center">PRX’s thought leadership and programming were highlighted in press that praised our work, awards that hailed our content, and appearances that celebrated the people behind the productions.</p>
