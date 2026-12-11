@@ -20,8 +20,8 @@ blocks:
       citation: "Audrey Mardavich, Executive Producer of Radiotopia"
       image: img/staff/audrey.webp
       audio:
-        url: assets/audio/audrey-mardavich-avery.mp3
-        transcript: assets/audio/audrey-mardavich-avery.vtt
+        url: https://f.prxu.org/9003/d88588fd-c178-4695-8f0f-ba0c7e9851fe/85abefb0-cd54-4db2-816a-dbd497838db0.mp3
+        transcript: https://f.prxu.org/9003/d88588fd-c178-4695-8f0f-ba0c7e9851fe/transcripts/08759a50-bc60-4440-bb7e-f1fbfa859128/audrey-mardavich-avery.vtt
   - text: |
       _Articles of Interest_ is built on things no algorithm can manufacture: a distinctive voice, a point of view, deep reporting, and passion. Work like this takes time, independence, and a support infrastructure behind the scenes that allows artists to focus on the story and craft behind the episode.
   - quote:
@@ -29,8 +29,8 @@ blocks:
       citation: "Avery Trufelman, Host of <i>Articles of Interest</i>"
       image: img/staff/avery.jpg
       audio:
-        url: assets/audio/avery-trufelman-aoi.mp3
-        transcript: assets/audio/avery-trufelman-aoi.vtt
+        url: https://f.prxu.org/9003/3bc1527b-fb04-4adc-ac7a-9f543f5b8ffa/b97d7b81-30b3-4a48-a23d-be569820c615.mp3
+        transcript: https://f.prxu.org/9003/3bc1527b-fb04-4adc-ac7a-9f543f5b8ffa/transcripts/f0e00dab-5228-4fdd-9631-3469c8d65a83/avery-trufelman-aoi.vtt
   - photos:
       - url: img/content/championing-human-innovation/avery.jpg
         alt: "A woman in a brown coat laughs as she and a man in a colorful patchwork vest hold small red objects in their hands at a crowded gathering."
@@ -43,8 +43,8 @@ blocks:
       citation: "Genevieve Sponsler, Lead Senior Producer & Senior Director of PRX Productions"
       image: img/staff/genevieve.jpg
       audio:
-        url: assets/audio/genevieve-sponsler.mp3
-        transcript: assets/audio/genevieve-sponsler.vtt
+        url: https://f.prxu.org/9003/02da0502-9ef5-4c50-8380-e583cb782393/ef183553-83fd-4b3b-8d55-37fb19ebed51.mp3
+        transcript: https://f.prxu.org/9003/02da0502-9ef5-4c50-8380-e583cb782393/transcripts/f2c815ca-650f-4091-9664-38ef98be7cfa/genevieve-sponsler.vtt
   - text: |
       Upholding human expertise is central, even as we explore the new frontiers technology is bringing us. This March, we started a journey with Fast Forward — an organization empowering nonprofits building tech and AI for humanity — to produce [_Otherwise_, a new podcast exploring AI that makes the world a little better](https://medium.com/prxofficial/fast-forward-and-prx-announces-otherwise-a-new-podcast-exploring-ai-for-humanity-f15cb2c99746), and the people who built it that way. We worked closely with Kevin Barenblat and Nicole Davenport, leaders at Fast Forward, to make their debut as podcast hosts, booked compelling guests, and ensured the production, press, and video presence were held to our quality standards.
 stats:
