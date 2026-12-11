@@ -22,8 +22,8 @@ blocks:
       citation: "Teejay Ameen, Broadcast Journalist &amp; UK Podcast Summit Participant"
       image: img/staff/teejay.jpg
       audio:
-        url: assets/audio/teejay-ameen-summit.mp3
-        transcript: assets/audio/teejay-ameen-summit.vtt
+        url: https://f.prxu.org/9003/e7c31742-1660-4f40-9c47-777b56f0da80/6ec74afc-b616-4f39-a3f2-3278b7a6476c.mp3
+        transcript: https://f.prxu.org/9003/e7c31742-1660-4f40-9c47-777b56f0da80/transcripts/432a6a42-ad4c-4468-ad22-3f7049a8f5f1/teejay-ameen-summit.vtt
   - text: |
       PRX is continually thinking about how the programs, convenings, and learning environments we create and host can be more equitable and accessible to the partners and communities we lift up and support, including offering programming for free and with universal travel stipends through the support of partners like Apple Podcasts. Expanding the conversation and allowing room for perspectives that build our empathy, curiosity, and humanity is at the core of PRX’s mission. It takes deliberate work to make the platforms, programs, and spaces we hold operate such that everyone who walks in feels invited, comfortable, and able to grow their craft.
   - quote:
@@ -31,8 +31,8 @@ blocks:
       citation: "John Offord, Audio Producer &amp; UK Podcast Summit Participant"
       image: img/staff/john.jpg
       audio:
-        url: assets/audio/john-offord-summit.mp3
-        transcript: assets/audio/john-offord-summit.vtt
+        url: https://f.prxu.org/9003/c8fcc54a-6371-4da6-afee-9a6984877982/c12eea50-33c4-45cd-ade1-c32c78021bd1.mp3
+        transcript: https://f.prxu.org/9003/c8fcc54a-6371-4da6-afee-9a6984877982/transcripts/e361a676-607b-4958-8586-432949648e01/john-offord-summit.vtt
   - photos:
       - url: img/content/renewing-public-media-promise/podcast-creator-summit-050226-245.jpg
         alt: "Participants with laptops talk around a table in a workshop room, with an Apple Podcasts sign in the background."
@@ -45,6 +45,6 @@ blocks:
       citation: "Jason Saldanha, CEO"
       image: img/staff/jason.webp
       audio:
-        url: assets/audio/jason-saldanha-vanguard-again.mp3
-        transcript: assets/audio/jason-saldanha-vanguard-again.vtt
+        url: https://f.prxu.org/9003/f47f3d5b-b780-40b0-bffb-c333e1196b44/2187e90b-105a-4bb6-bf1e-db537ea1b98a.mp3
+        transcript: https://f.prxu.org/9003/f47f3d5b-b780-40b0-bffb-c333e1196b44/transcripts/1f3d382e-7f81-4f48-9715-44334e6d0449/jason-saldanha-vanguard-again.vtt
 ---

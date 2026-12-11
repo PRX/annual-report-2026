@@ -20,8 +20,8 @@ blocks:
       citation: "Emily Cohen, Executive Director &amp; Station Manager <br>of <a href=\"https://891khol.org/\">KHOL in Jackson Hole, Wyoming</a>"
       image: img/staff/emily.jpg
       audio:
-        url: assets/audio/emily-cohen-khol.mp3
-        transcript: assets/audio/emily-cohen-khol.vtt
+        url: https://f.prxu.org/9003/9fd99e26-2349-48b7-b778-99f7222f6ee0/ec0bfd2a-6fb8-4295-83fc-b79cae17bda3.mp3
+        transcript: https://f.prxu.org/9003/9fd99e26-2349-48b7-b778-99f7222f6ee0/transcripts/5f183038-02ae-4c69-8f0c-326b40f7f77c/emily-cohen-khol.vtt
   - text: |
       It’s not just stations that benefit from PRX’s infrastructure. Independent producers, like composer Tyler Kline, who hosts and produces [_Living Classical_](https://www.looseleaftransmissions.com/), can regularly hear his show on more than a dozen stations nationwide. Through the PRX Exchange — our online marketplace for public radio distribution — _Living Classical_ is available to stations in the United States free of charge, so they can diversify their airtime on a weekly, monthly, or periodic basis, and cultivate the next wave of listeners.
   - quote:
@@ -29,8 +29,8 @@ blocks:
       citation: "Tyler Kline, Host &amp; Producer of <i>Living Classical</i>"
       image: img/staff/tyler.jpg
       audio:
-        url: assets/audio/tyler-kline-living-classical.mp3
-        transcript: assets/audio/tyler-kline-living-classical.vtt
+        url: https://f.prxu.org/9003/7824e7a1-c928-40ef-b569-6b085b95e90e/9ffd99fc-8338-40a6-baf0-ea6548814c1f.mp3
+        transcript: https://f.prxu.org/9003/7824e7a1-c928-40ef-b569-6b085b95e90e/transcripts/7f2e32a1-09b6-4412-a6b8-583aa230b5a8/tyler-kline-living-classical.vtt
   - photos:
       - url: img/content/reaching-local-listeners/carolyn-beeler-bangladesh-elections.jpg
         alt: "A man in a light jacket points into the distance while a woman wearing headphones holds out a microphone to record him, on a tree-lined path beside a canal and apartment buildings."
@@ -48,8 +48,8 @@ blocks:
       citation: "Sean Nesbitt, Senior Director of Public Media Strategy"
       image: img/staff/sean.webp
       audio:
-        url: assets/audio/Sean-communityv2a.mp3
-        transcript: assets/audio/Sean-communityv2.vtt
+        url: https://f.prxu.org/9003/379c8673-c97d-4adb-b8f9-b8c93b0574de/4affc413-6e06-40a1-b4c5-fe3524338869.mp3
+        transcript: https://f.prxu.org/9003/379c8673-c97d-4adb-b8f9-b8c93b0574de/transcripts/0b5ef103-71a9-45c1-bbb2-bdc0a5e5ef8f/sean-nesbitt-radio-community-impact.vtt
 stats:
   file: stats-reaching-local-listeners-nationally
 ---

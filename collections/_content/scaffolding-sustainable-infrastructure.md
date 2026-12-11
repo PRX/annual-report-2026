@@ -20,8 +20,8 @@ blocks:
       citation: "Chad Lampe, Director of Public Media Partnerships"
       image: img/staff/chad.webp
       audio:
-        url: assets/audio/chad-lampe-more-choice.mp3
-        transcript: assets/audio/chad-lampe-more-choice.vtt
+        url: https://f.prxu.org/9003/59df72fd-a093-405d-b63a-0a3eb39a9cc0/3c0e25fa-5509-43ca-9b30-16fca044aeb2.mp3
+        transcript: https://f.prxu.org/9003/59df72fd-a093-405d-b63a-0a3eb39a9cc0/transcripts/56c1ac66-4bb7-42dd-8db7-13501cfb5876/chad-lampe-more-choice.vtt
   - text: |
       PRX kept many services free for at least 347 stations with financial support through [Public Media Infrastructure](https://publicmedia.tech/). PMI is a new nonprofit founded by five leading public media organizations, including PRX, coordinating services across the sector in the wake of federal defunding and the closure of the Corporation for Public Broadcasting. Investment from PMI also supports our tech team’s work to build a brand-safe, vetted ad marketplace. This will allow for a network effect, helping station producers generate additional revenue on their podcast content, while protecting listeners who will never have their private data compromised for ad sales. In January, [PRX acquired Soundrise](https://medium.com/prxofficial/prx-expands-podcast-sponsorship-capabilities-with-strategic-acquisition-of-soundrise-36357693143e), expanding our sponsorship sales capabilities and bringing additional expertise in connecting mission-driven audio with values-aligned advertisers. Soundrise has since been fully integrated into PRX, creating a unified sales operation across our podcast, broadcast, and digital portfolio.
   - photos:
@@ -36,8 +36,8 @@ blocks:
       citation: "Brandon Hundt, Director of Technical Product Management"
       image: /img/staff/brandon.png
       audio:
-        url: assets/audio/brandon-2.mp3
-        transcript: assets/audio/brandon-tech.vtt
+        url: https://f.prxu.org/9003/b283c0dc-f642-4786-9af2-ee88032970c8/12c09a34-9caf-4b3d-9263-23d2ea493f11.mp3
+        transcript: https://f.prxu.org/9003/b283c0dc-f642-4786-9af2-ee88032970c8/transcripts/33658310-b79b-4d2a-8083-4e4c779cd9f4/brandon-tech.vtt
   - text: |
       Part of our team’s job is to support public media’s future capacity. Many smaller stations have never had access to technology like dynamic ad injection — a Dovetail feature that allows stations to leverage new sponsor and fundraising messages across their catalog, instead of uploading baked-in ads that quickly become outdated. Others have questions about how to bundle their digital assets — like newsletters, podcasts, and displays — to make the most impact. Some larger stations have relied on expensive commercial technology that isn’t designed with public media in mind. PRX works with each partner on a person-to-person level to the benefit of the station, the system, and the listener tuning in at home.
   - quote:
@@ -45,8 +45,8 @@ blocks:
       citation: "Sean Nesbitt, Senior Director of Public Media Strategy"
       image: img/staff/sean.webp
       audio:
-        url: assets/audio/Sean-peoplev2.mp3
-        transcript: assets/audio/Sean-peoplev2.vtt
+        url: https://f.prxu.org/9003/17971aa9-9df2-4f64-83b0-71b92646d6ae/9d86f004-f295-4a83-b6eb-ce40e22cb951.mp3
+        transcript: https://f.prxu.org/9003/17971aa9-9df2-4f64-83b0-71b92646d6ae/transcripts/73b16b73-3871-40b3-984b-68ec4147187f/Sean-peoplev2.vtt
 stats:
   file: stats-scaffolding-sustainable-infrastructure
 ---
