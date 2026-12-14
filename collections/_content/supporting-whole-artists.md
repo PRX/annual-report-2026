@@ -22,8 +22,8 @@ blocks:
       citation: "Sean Nesbitt, Senior Director of Public Media Strategy"
       image: img/staff/sean.webp
       audio:
-        url: assets/audio/Sean-ideas-to-Lifev3.mp3
-        transcript: assets/audio/Sean-ideas-to-Lifev3.vtt
+        url: https://f.prxu.org/9003/a5ba5c80-2d84-4112-b791-0532762bf791/5a583854-07b4-4964-9118-f44537d1c2c2.mp3
+        transcript: https://f.prxu.org/9003/a5ba5c80-2d84-4112-b791-0532762bf791/transcripts/e2862dcf-c21a-44ed-a691-3723dcc3ae3e/Sean-ideas-to-Lifev3.vtt
   - photos:
       - url: img/content/supporting-whole-artist/HrishikeshHirway.jpg
         alt: "Black-and-white photo of two people speaking into microphones on a dark stage, with audience members silhouetted in the foreground."

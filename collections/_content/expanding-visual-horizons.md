@@ -22,8 +22,8 @@ blocks:
       citation: "Jocelyn Gonzales, Executive Producer of PRX Productions"
       image: img/staff/jocelyn.jpg
       audio:
-        url: assets/audio/jocelyn-gonzales-video.mp3
-        transcript: assets/audio/jocelyn-gonzales-video.vtt
+        url: https://f.prxu.org/9003/588c00d2-2f75-4ae3-aeef-885103796440/6508676a-8852-415c-9fcb-ca27714d8d25.mp3
+        transcript: https://f.prxu.org/9003/588c00d2-2f75-4ae3-aeef-885103796440/transcripts/f6f26b41-e1ff-4690-823b-9ee4791abf23/jocelyn-gonzales-video.vtt
   - photos:
       - url: img/content/awards-press/tribeca-yoweishaw-542.jpg
         alt: "A woman in a pink suit speaking into a microphone on stage, seen past the backs of seated audience members."
@@ -36,8 +36,8 @@ blocks:
       citation: "Stephanie Kuo, Vice President of Content &amp; Marketing"
       image: img/staff/steph.webp
       audio:
-        url: assets/audio/stephanie-kuo-ecosystem-growth.mp3
-        transcript: assets/audio/stephanie-kuo-ecosystem-growth.vtt
+        url: https://f.prxu.org/9003/58c84efb-2c8d-48d0-be02-b6491681716c/b697e39b-5ee9-4495-ac92-12f341f8835b.mp3
+        transcript: https://f.prxu.org/9003/58c84efb-2c8d-48d0-be02-b6491681716c/transcripts/71fd8626-1311-4509-b3e6-28ad61cd0ab6/stephanie-kuo-ecosystem-growth.vtt
   - text: |
       The knowledge we build around video podcasting is shared across our entire portfolio with a goal of demystifying the platforms, keeping up with shifting culture, and building the confidence to stretch into new opportunities. When we explore video as the next frontier for growth, we can show producers what success looks like, what performs well, and how the backend works. Our goal is to ensure audio-first producers feel competitive in an ecosystem that is increasingly prioritizing video.
 stats:
