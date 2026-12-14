@@ -49,7 +49,7 @@ blocks:
       image: img/staff/sean.webp
       audio:
         url: https://f.prxu.org/9003/379c8673-c97d-4adb-b8f9-b8c93b0574de/4affc413-6e06-40a1-b4c5-fe3524338869.mp3
-        transcript: https://f.prxu.org/9003/379c8673-c97d-4adb-b8f9-b8c93b0574de/transcripts/0b5ef103-71a9-45c1-bbb2-bdc0a5e5ef8f/sean-nesbitt-radio-community-impact.vtt
+        transcript: https://f.prxu.org/9003/379c8673-c97d-4adb-b8f9-b8c93b0574de/transcripts/757a7f5b-9bac-4265-8140-2f5d99d386f3/Sean-communityv2.vtt
 stats:
   file: stats-reaching-local-listeners-nationally
 ---

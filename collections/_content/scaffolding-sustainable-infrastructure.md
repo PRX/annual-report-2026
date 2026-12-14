@@ -37,7 +37,7 @@ blocks:
       image: /img/staff/brandon.png
       audio:
         url: https://f.prxu.org/9003/b283c0dc-f642-4786-9af2-ee88032970c8/12c09a34-9caf-4b3d-9263-23d2ea493f11.mp3
-        transcript: https://f.prxu.org/9003/b283c0dc-f642-4786-9af2-ee88032970c8/transcripts/33658310-b79b-4d2a-8083-4e4c779cd9f4/brandon-tech.vtt
+        transcript: https://f.prxu.org/9003/b283c0dc-f642-4786-9af2-ee88032970c8/transcripts/e9b07831-7941-46b1-aeac-6605a24bd471/brandon-2.vtt
   - text: |
       Part of our team’s job is to support public media’s future capacity. Many smaller stations have never had access to technology like dynamic ad injection — a Dovetail feature that allows stations to leverage new sponsor and fundraising messages across their catalog, instead of uploading baked-in ads that quickly become outdated. Others have questions about how to bundle their digital assets — like newsletters, podcasts, and displays — to make the most impact. Some larger stations have relied on expensive commercial technology that isn’t designed with public media in mind. PRX works with each partner on a person-to-person level to the benefit of the station, the system, and the listener tuning in at home.
   - quote:
